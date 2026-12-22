@@ -1,3 +1,25 @@
 # PZTranslations
 
-Коллекция независимых русификаторов модов Project Zomboid.
+[![CI](https://github.com/Duby67/PZTranslations/actions/workflows/ci.yml/badge.svg?branch=develop)](https://github.com/Duby67/PZTranslations/actions/workflows/ci.yml)
+[![Project Zomboid — Build 42](https://img.shields.io/badge/Project%20Zomboid-Build%2042-876f49)](https://store.steampowered.com/app/108600/Project_Zomboid/)
+[![MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-7c3aed)](LICENSE)
+
+Коллекция независимых русификаторов модов Project Zomboid. Каждый перевод устанавливается и обновляется отдельно; инструменты подготовки и проверки общие для всех.
+
+## Русификаторы
+
+Готовые переводы появятся здесь со ссылками на оригинальный мод, актуальную версию и Steam Workshop. Совместимость с версией игры указывается для каждого перевода отдельно.
+
+Масштабные проекты ведутся отдельно: [ProjectALife-RU](https://github.com/Duby67/ProjectALife-RU).
+
+## Разработка
+
+- [Структура и работа с оригиналами](docs/DEVELOPMENT.md).
+- [Участие в проекте и проверки](docs/CONTRIBUTING.md).
+- [Правила перевода](docs/TRANSLATION.md).
+- [Порядок выпуска](docs/RELEASING.md) и [изменения общих инструментов](docs/CHANGELOG.md).
+- [Безопасность](docs/SECURITY.md), [план разработки](docs/TODO.md).
+
+Оригинальные моды устанавливаются отдельно. Репозиторий не распространяет их исходники и ресурсы.
+
+[MITNC-1.0](LICENSE) применяется только к собственным материалам проекта в пределах принадлежащих ему прав. Права на оригинальные моды и сторонние материалы остаются у правообладателей.
