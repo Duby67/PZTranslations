@@ -37,7 +37,6 @@
 ### Интерфейс, карта и связь
 
 - Better Walkie Talkies
-- CleanHotBar
 - CleanUI
 - Draw On The Map
 - Mini Health Panel
