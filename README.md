@@ -18,7 +18,6 @@
 
 - Gunworks Heavy Ordnance
 - Gunworks-gang
-- Legendary Naginata
 - Point Blank
 - ShotgunTrajectory
 - XM-556 Hurricane

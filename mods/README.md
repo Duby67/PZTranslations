@@ -111,7 +111,6 @@ mods/<slug>/
 - [HNDLBR_Preppers](hndlbr-preppers/)
 - [isoContainers](isocontainers/)
 - [KI5trailers](ki5trailers/)
-- [LNB42](lnb42/)
 - [Military_Tool_Kit](military-tool-kit/)
 - [MiniHealthPanel](minihealthpanel/)
 - [MoodleFramework](moodleframework/)
