@@ -101,7 +101,6 @@ mods/<slug>/
 - [Elevators](elevators/)
 - [FunctionalGutters](functionalgutters/)
 - [FWOBenchPressTreadmill / FWOFitnessWorkoutOverhaul](fwobenchpresstreadmill/)
-- [GanydeBielovzki's Frockin Wiseguys](ganydebielovzki-s-frockin-wiseguys/)
 - [HeavyOrdnance](heavyordnance/)
 - [HereGoesTheSun](heregoesthesun/)
 - [HGOEXP](hgoexp/)

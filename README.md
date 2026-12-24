@@ -23,7 +23,6 @@
 
 ### Одежда, снаряжение и внешность
 
-- Frockin Wiseguys!
 - Handlebar's Preppers
 - Spongie's Character Customisation
 - Spongie's Character Customisation - Details Pack
@@ -183,6 +182,7 @@
 
 Улучшения русской локализации для интеграции в оригинальные моды. Отдельно не сопровождаются и не публикуются.
 
+- [Frockin Wiseguys!](contributions/frockin-wiseguys/)
 - [Point Blank](contributions/point-blank/Sandbox.json)
 
 [Каталог переводов для авторов](contributions/README.md).
