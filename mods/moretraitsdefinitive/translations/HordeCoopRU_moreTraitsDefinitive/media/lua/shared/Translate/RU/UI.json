@@ -1,8 +1,0 @@
-{
-  "UI_antiquecorpseconvert": "Переработать труп",
-  "UI_corpseconvert_missing": "Не хватает материалов:",
-  "UI_corpseconvert_missing_holder": "Пустой или наполовину пустой мешок",
-  "UI_corpseconvert_missing_knife": "Острый нож",
-  "UI_corpseconvert_missing_mortar": "Ступка и пестик",
-  "UI_HordeCoopRU_moreTraitsDefinitive_ChangesMadeHereArePurelyClientSide": "Эти изменения действуют только на вашем клиенте."
-}

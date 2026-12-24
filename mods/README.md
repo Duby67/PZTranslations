@@ -110,7 +110,6 @@ mods/<slug>/
 - [MiniHealthPanel](minihealthpanel/)
 - [MoodleFramework](moodleframework/)
 - [MoreDamagedObjects](moredamagedobjects/)
-- [moreTraitsDefinitive](moretraitsdefinitive/)
 - [N&CsNarcotics](n-csnarcotics/)
 - [NeatLockpicking](neatlockpicking/)
 - [NepWreckWorkingCars](nepwreckworkingcars/)
