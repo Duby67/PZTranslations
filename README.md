@@ -32,7 +32,6 @@
 
 ### Персонаж, навыки и здоровье
 
-- Skill Recovery Journal
 - Traits As Skills
 - Traits As Skills - More Traits
 
