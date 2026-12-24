@@ -150,4 +150,3 @@ mods/<slug>/
 - [VVR](vvr/)
 - [WayMoreCars](waymorecars/)
 - [zReApoModernArmor](zreapomodernarmor/)
-- [zReApoPonchosB42](zreapoponchosb42/)
