@@ -13,6 +13,7 @@
 | [More Traits Definitive](https://steamcommunity.com/sharedfiles/filedetails/?id=3799050151) | [UI.json](more-traits-definitive/UI.json) (241 ключ, 5 исправлений, B42.23.0) | Готов к передаче автору |
 | [N&C's Narcotics](https://steamcommunity.com/sharedfiles/filedetails/?id=3404956403) | [EN](n-csnarcotics/EN/UI.json) и [RU](n-csnarcotics/RU/UI.json) (8 реплик, B42.23.0) | Требуется интеграция автором |
 | [Point Blank](https://steamcommunity.com/sharedfiles/filedetails/?id=2990322197) | [Sandbox.json](point-blank/Sandbox.json) (23 ключа, B42.23.0) | Готов к передаче автору |
+| [Skill Recovery Journal](https://steamcommunity.com/sharedfiles/filedetails/?id=2503622437) | [Пять словарей RU](skill-recovery-journal/) (78 ключей, B42.23.0) | Готов к передаче автору |
 
 Оба модуля FWO входят в одну публикацию Workshop. Файлы каждого модуля поместите в его каталог `42/media/lua/shared/Translate/RU/`. У `FWOFitnessWorkoutOverhaul` и `FWOBenchPressTreadmill` разные файлы `Sandbox.json`.
 
@@ -29,3 +30,7 @@
 В `NnC_OnEat.lua` для списков `NnC_AddictLines`, `NnC_AddictLinesStrong` и `NnC_ODLines` используйте соответственно ключи `UI_NnC_Addict_*`, `UI_NnC_AddictStrong_*` и `UI_NnC_OD_*` в исходном порядке. В одиночной игре вызывайте `getText()` перед показом реплики. В сетевой игре передавайте выбранный ключ в команде `Warn` и получайте текст на языке игрока в `NnC_ModSync.lua`. Для совместимости со старым сервером сохраните вывод готового текста, если ключ отсутствует.
 
 Point Blank: Mod ID `hf_point_blank`. Файл предназначен для `media/lua/shared/Translate/RU/Sandbox.json` в оригинальном моде.
+
+Для Skill Recovery Journal поместите пять JSON-файлов в `common/media/lua/shared/Translate/RU/`. Остальные языки, панель администратора и меню отладки остаются без изменений.
+
+В игровой подсказке уровень навыка выводится через английскую строку `to Level`. Автору можно вынести её в отдельный ключ с подстановкой уровня в EN и RU, например `to Level %1` и `до ур. %1`. В словарях пока только ключи, которые уже есть в оригинале.

@@ -123,7 +123,6 @@ mods/<slug>/
 - [SaucedCarts](saucedcarts/)
 - [SaucedTrolleys](saucedtrolleys/)
 - [ShotgunTrajectory](shotguntrajectory/)
-- [SkillRecoveryJournal](skillrecoveryjournal/)
 - [SmokingSoundsOverhaul](smokingsoundsoverhaul/)
 - [StarlitLibrary](starlitlibrary/)
 - [SWMG](swmg/)
