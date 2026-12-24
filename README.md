@@ -37,7 +37,6 @@
 ### Интерфейс, карта и связь
 
 - Better Walkie Talkies
-- CH Status HUD
 - CleanHotBar
 - CleanUI
 - Draw On The Map

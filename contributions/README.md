@@ -6,6 +6,7 @@
 
 | Мод | Файл | Статус |
 | --- | --- | --- |
+| [CH Status HUD](https://steamcommunity.com/sharedfiles/filedetails/?id=3776182375) | [Sandbox.json](ch-status-hud/Sandbox.json), [UI.json](ch-status-hud/UI.json) и [названия цветов](ch-status-hud/README.md) (B42.23.0) | Готов к передаче автору |
 | [FWO Fitness Workout Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=2940354599) | [Sandbox.json](fwo-fitness-workout-overhaul/Sandbox.json) (33 ключа, B42.23.0) | Готов к передаче автору |
 | [FWO Working Bench Press & Treadmill](https://steamcommunity.com/sharedfiles/filedetails/?id=2940354599) | [IG_UI.json](fwo-bench-press-treadmill/IG_UI.json) (11 ключей), [Sandbox.json](fwo-bench-press-treadmill/Sandbox.json) (17 ключей, B42.23.0) | Готов к передаче автору |
 | [Frockin Wiseguys!](https://steamcommunity.com/sharedfiles/filedetails/?id=3538760023) | [ItemName.json](frockin-wiseguys/ItemName.json) (33 названия), [Tooltip.json](frockin-wiseguys/Tooltip.json) (2 подсказки, B42.23.0) | Готов к передаче автору |
