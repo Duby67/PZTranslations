@@ -11,6 +11,7 @@
 | [Frockin Wiseguys!](https://steamcommunity.com/sharedfiles/filedetails/?id=3538760023) | [ItemName.json](frockin-wiseguys/ItemName.json) (33 названия), [Tooltip.json](frockin-wiseguys/Tooltip.json) (2 подсказки, B42.23.0) | Готов к передаче автору |
 | [Immersive Suicide](https://steamcommunity.com/sharedfiles/filedetails/?id=3426448380) | [Sandbox.json](immersive-suicide/Sandbox.json) (5 ключей), [UI.json](immersive-suicide/UI.json) (6 ключей, B42.23.0) | Готов к передаче автору |
 | [More Traits Definitive](https://steamcommunity.com/sharedfiles/filedetails/?id=3799050151) | [UI.json](more-traits-definitive/UI.json) (241 ключ, 5 исправлений, B42.23.0) | Готов к передаче автору |
+| [N&C's Narcotics](https://steamcommunity.com/sharedfiles/filedetails/?id=3404956403) | [EN](n-csnarcotics/EN/UI.json) и [RU](n-csnarcotics/RU/UI.json) (8 реплик, B42.23.0) | Требуется интеграция автором |
 | [Point Blank](https://steamcommunity.com/sharedfiles/filedetails/?id=2990322197) | [Sandbox.json](point-blank/Sandbox.json) (23 ключа, B42.23.0) | Готов к передаче автору |
 
 Оба модуля FWO входят в одну публикацию Workshop. Файлы каждого модуля поместите в его каталог `42/media/lua/shared/Translate/RU/`. У `FWOFitnessWorkoutOverhaul` и `FWOBenchPressTreadmill` разные файлы `Sandbox.json`.
@@ -22,5 +23,9 @@
 Для More Traits Definitive (Mod ID `moreTraitsDefinitive`) замените `42.0/media/lua/shared/Translate/RU/UI.json`. Переведены пункт контекстного меню и четыре строки подсказки о недостающих материалах.
 
 Дополнительно автору можно предложить вынести текст из `MT_PZAPIOptions.lua` в ключ `UI_MoreTraits_Options_ClientOnly` и вызывать `getText()`. Английский текст — «Changes made here are purely client-side.», русский — «Эти изменения действуют только на вашем клиенте». Ключ в словарь пока не добавлен.
+
+Для N&C's Narcotics добавьте восемь пар ключей и значений в соответствующие словари `42/media/lua/shared/Translate/{EN,RU}/UI.json`. **Не заменяйте файлы целиком** — в каждом уже есть 19 строк.
+
+В `NnC_OnEat.lua` для списков `NnC_AddictLines`, `NnC_AddictLinesStrong` и `NnC_ODLines` используйте соответственно ключи `UI_NnC_Addict_*`, `UI_NnC_AddictStrong_*` и `UI_NnC_OD_*` в исходном порядке. В одиночной игре вызывайте `getText()` перед показом реплики. В сетевой игре передавайте выбранный ключ в команде `Warn` и получайте текст на языке игрока в `NnC_ModSync.lua`. Для совместимости со старым сервером сохраните вывод готового текста, если ключ отсутствует.
 
 Point Blank: Mod ID `hf_point_blank`. Файл предназначен для `media/lua/shared/Translate/RU/Sandbox.json` в оригинальном моде.
