@@ -24,9 +24,6 @@
 ### Одежда, снаряжение и внешность
 
 - Handlebar's Preppers
-- Spongie's Character Customisation
-- Spongie's Character Customisation - Details Pack
-- Spongie's Hair
 - Tomb's Player Body - [Customisation]
 - Tomb's Wardrobe - Alternative
 - Vanilla Clothing Expansion
