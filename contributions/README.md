@@ -10,6 +10,7 @@
 | [FWO Working Bench Press & Treadmill](https://steamcommunity.com/sharedfiles/filedetails/?id=2940354599) | [IG_UI.json](fwo-bench-press-treadmill/IG_UI.json) (11 ключей), [Sandbox.json](fwo-bench-press-treadmill/Sandbox.json) (17 ключей, B42.23.0) | Готов к передаче автору |
 | [Frockin Wiseguys!](https://steamcommunity.com/sharedfiles/filedetails/?id=3538760023) | [ItemName.json](frockin-wiseguys/ItemName.json) (33 названия), [Tooltip.json](frockin-wiseguys/Tooltip.json) (2 подсказки, B42.23.0) | Готов к передаче автору |
 | [Immersive Suicide](https://steamcommunity.com/sharedfiles/filedetails/?id=3426448380) | [Sandbox.json](immersive-suicide/Sandbox.json) (5 ключей), [UI.json](immersive-suicide/UI.json) (6 ключей, B42.23.0) | Готов к передаче автору |
+| [More Traits Definitive](https://steamcommunity.com/sharedfiles/filedetails/?id=3799050151) | [UI.json](more-traits-definitive/UI.json) (241 ключ, 5 исправлений, B42.23.0) | Готов к передаче автору |
 | [Point Blank](https://steamcommunity.com/sharedfiles/filedetails/?id=2990322197) | [Sandbox.json](point-blank/Sandbox.json) (23 ключа, B42.23.0) | Готов к передаче автору |
 
 Оба модуля FWO входят в одну публикацию Workshop. Файлы каждого модуля поместите в его каталог `42/media/lua/shared/Translate/RU/`. У `FWOFitnessWorkoutOverhaul` и `FWOBenchPressTreadmill` разные файлы `Sandbox.json`.
@@ -17,5 +18,9 @@
 Для Frockin Wiseguys! (Mod ID `GanydeBielovzki's Frockin Wiseguys`) поместите оба файла в `42/media/lua/shared/Translate/RU/` оригинального мода.
 
 Для Immersive Suicide (Mod ID `stanks_suicide`) поместите оба файла в `42.0/media/lua/shared/Translate/RU/` оригинального мода.
+
+Для More Traits Definitive (Mod ID `moreTraitsDefinitive`) замените `42.0/media/lua/shared/Translate/RU/UI.json`. Переведены пункт контекстного меню и четыре строки подсказки о недостающих материалах.
+
+Дополнительно автору можно предложить вынести текст из `MT_PZAPIOptions.lua` в ключ `UI_MoreTraits_Options_ClientOnly` и вызывать `getText()`. Английский текст — «Changes made here are purely client-side.», русский — «Эти изменения действуют только на вашем клиенте». Ключ в словарь пока не добавлен.
 
 Point Blank: Mod ID `hf_point_blank`. Файл предназначен для `media/lua/shared/Translate/RU/Sandbox.json` в оригинальном моде.

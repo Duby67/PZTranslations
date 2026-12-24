@@ -32,7 +32,6 @@
 
 ### Персонаж, навыки и здоровье
 
-- More Traits Definitive
 - N&C's Narcotics
 - Skill Recovery Journal
 - Traits As Skills
