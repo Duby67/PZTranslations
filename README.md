@@ -14,17 +14,19 @@
 
 ## Список модов
 
+✅ — перевод проверен пользователем. Без отметки — ожидает проверки.
+
 ### Оружие и боеприпасы
 
-- Gunworks Heavy Ordnance
-- Gunworks-gang
-- ShotgunTrajectory
-- XM-556 Hurricane
+- ✅ Gunworks Heavy Ordnance
+- ✅ Gunworks-gang
+- ✅ ShotgunTrajectory
+- ✅ XM-556 Hurricane
 
 ### Одежда, снаряжение и внешность
 
-- Handlebar's Preppers
-- Tomb's Player Body - [Customisation]
+- ✅ Handlebar's Preppers
+- ✅ Tomb's Player Body - [Customisation]
 - Tomb's Wardrobe - Alternative
 - Vanilla Clothing Expansion
 - zRe Apo Modern Armor
