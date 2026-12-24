@@ -32,7 +32,6 @@
 
 ### Персонаж, навыки и здоровье
 
-- Immersive Suicide
 - More Traits Definitive
 - N&C's Narcotics
 - Skill Recovery Journal

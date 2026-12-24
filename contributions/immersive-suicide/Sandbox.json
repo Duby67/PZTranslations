@@ -1,0 +1,7 @@
+{
+  "Sandbox_ImmersiveSuicide": "Immersive Suicide",
+  "Sandbox_ImmersiveSuicide_ForceZombification": "Принудительная зомбификация",
+  "Sandbox_ImmersiveSuicide_ForceZombification_tooltip": "Когда поставлена галочка, игрок всегда становится зомби после самоубийства, даже если он не был инфицирован.",
+  "Sandbox_ImmersiveSuicide_ShowConfirmationModal": "Запрашивать подтверждение?",
+  "Sandbox_ImmersiveSuicide_ShowConfirmationModal_tooltip": "Показывать окно подтверждения перед самоубийством персонажа?"
+}
