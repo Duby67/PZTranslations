@@ -71,6 +71,15 @@ class ProjectChecks(unittest.TestCase):
         path.write_text('{"key": NaN}', encoding="utf-8")
         self.assertTrue(check_translations(self.root))
 
+    def test_contribution_json(self):
+        folder = self.root / "contributions" / "example-mod"
+        folder.mkdir(parents=True)
+        (folder / "Sandbox.json").write_text('{"key": "Перевод"}', encoding="utf-8")
+        self.assertEqual(check_translations(self.root), [])
+        self.assertEqual(check_mods(self.root), [])
+        (folder / "Sandbox.json").write_text('{"key": 1, "key": 2}', encoding="utf-8")
+        self.assertIn("duplicate JSON key", check_translations(self.root)[0])
+
     def test_local_directories(self):
         errors = check_tracked_paths(
             ["upstream/mod.lua", "dist/mod.zip", "work/strings.json", "docs/DEVELOPMENT.md"]

@@ -106,7 +106,6 @@ mods/<slug>/
 - [GanydeBielovzki's Frockin Wiseguys](ganydebielovzki-s-frockin-wiseguys/)
 - [HeavyOrdnance](heavyordnance/)
 - [HereGoesTheSun](heregoesthesun/)
-- [hf_point_blank](hf-point-blank/)
 - [HGOEXP](hgoexp/)
 - [HNDLBR_Preppers](hndlbr-preppers/)
 - [isoContainers](isocontainers/)
