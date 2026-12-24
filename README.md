@@ -1,5 +1,9 @@
 # PZTranslations
 
+[![CI](https://github.com/Duby67/PZTranslations/actions/workflows/ci.yml/badge.svg?branch=develop)](https://github.com/Duby67/PZTranslations/actions/workflows/ci.yml)
+[![Project Zomboid — Build 42](https://img.shields.io/badge/Project%20Zomboid-Build%2042-876f49)](https://store.steampowered.com/app/108600/Project_Zomboid/)
+[![MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-7c3aed)](LICENSE)
+
 Русские переводы модов для **Project Zomboid Build 42**. Можно выбрать только те переводы, которые нужны для вашей сборки.
 
 Для каждого перевода нужен оригинальный мод. В меню «Моды» включите оба и поставьте перевод после оригинала в порядке загрузки. В настройках игры выберите русский язык.
