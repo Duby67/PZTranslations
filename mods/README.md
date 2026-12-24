@@ -133,7 +133,6 @@ mods/<slug>/
 - [SWMG](swmg/)
 - [TMMMB42.13+](tmmmb42-13/)
 - [TombBodyCustom](tombbodycustom/)
-- [TombWardrobeALT](tombwardrobealt/)
 - [traitsAsSkills](traitsasskills/)
 - [TraitsAsSkills_MoreTraits](traitsasskills-moretraits/)
 - [TrueActionsDancing](trueactionsdancing/)
