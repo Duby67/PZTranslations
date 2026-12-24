@@ -91,7 +91,6 @@ mods/<slug>/
 - [BetterWalkieTalkies](betterwalkietalkies/)
 - [BobrMinigun](bobrminigun/)
 - [BuildingCraft](buildingcraft/)
-- [CleanUI](cleanui/)
 - [damnlib](damnlib/)
 - [DG_MIVehicles](dg-mivehicles/)
 - [DRAW_ON_MAP](draw-on-map/)
