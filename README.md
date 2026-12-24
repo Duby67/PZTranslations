@@ -23,8 +23,6 @@
 
 ### Одежда, снаряжение и внешность
 
-- Authentic Z - Backpacks+
-- Escape From Tarkov Backpacks
 - Frockin Wiseguys!
 - Handlebar's Preppers
 - Spongie's Character Customisation
