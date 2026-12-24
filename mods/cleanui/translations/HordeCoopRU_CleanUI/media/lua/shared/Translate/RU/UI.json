@@ -1,9 +1,0 @@
-{
-  "UI_CleanUI_ModName": "CleanUI — Интерфейс",
-  "UI_CleanUI_RestoreDefaults": "Сбросить настройки CleanUI",
-  "UI_CleanUI_RestoreDefaults_Tooltip": "Возвращает исходные настройки мода. Сохранённое расположение окон и файлы настроек сохраняются.",
-  "UI_CleanUI_ShowWeightColumn_Tooltip": "Добавляет в окна инвентаря и добычи столбец с весом отдельных предметов и стопок.",
-  "UI_CleanUI_UseCleanUIInventory": "Панели инвентаря CleanUI",
-  "UI_CleanUI_UseCleanUIInventory_Tooltip": "Заменяет стандартные окна инвентаря и добычи панелями CleanUI.",
-  "UI_optionscreen_binding_CleanUI": "CleanUI — Управление"
-}
