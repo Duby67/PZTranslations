@@ -1,0 +1,23 @@
+{
+  "IGUI_VehicleName90pierceArrow": "Pierce Arrow Pumper (1990 г.)",
+  "IGUI_VehicleName90pierceArrowQuint": "Pierce Arrow Quint Ladder Truck (1990 г.)",
+  "IGUI_VehiclePart1500WaterTruckTank": "Цистерна для воды",
+  "IGUI_VehiclePartARRWHoses": "Пожарные рукава",
+  "IGUI_VehiclePartARRWLadders": "Лестницы",
+  "IGUI_VehiclePartARRWTrunk": "Багажный отсек",
+  "IGUI_VehiclePartARRWTrunkLBL": "Нижний левый отсек",
+  "IGUI_VehiclePartARRWTrunkLBR": "Нижний правый отсек",
+  "IGUI_VehiclePartARRWTrunkLTL": "Верхний левый отсек",
+  "IGUI_VehiclePartARRWTrunkLTR": "Верхний правый отсек",
+  "IGUI_VehiclePartARRWTrunkRBL": "Нижний левый отсек",
+  "IGUI_VehiclePartARRWTrunkRBR": "Нижний правый отсек",
+  "IGUI_VehiclePartARRWTrunkRL": "Левый отсек",
+  "IGUI_VehiclePartARRWTrunkRR": "Правый отсек",
+  "IGUI_VehiclePartARRWTrunkRTL": "Верхний левый отсек",
+  "IGUI_VehiclePartARRWTrunkRTR": "Верхний правый отсек",
+  "IGUI_VehiclePartCatARRWlefttrunk": "Левый отсек",
+  "IGUI_VehiclePartCatARRWrighttrunk": "Правый отсек",
+  "IGUI_VehiclePartTrunkDoorLeft": "Крышки левых отсеков",
+  "IGUI_VehiclePartTrunkDoorRear": "Крышка багажника",
+  "IGUI_VehiclePartTrunkDoorRight": "Крышки правых отсеков"
+}

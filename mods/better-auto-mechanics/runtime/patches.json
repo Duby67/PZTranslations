@@ -1,0 +1,22 @@
+{
+  "id": "HordeCoopRU_better_auto_mechanics",
+  "require": "better-auto-mechanics",
+  "files": [
+    {
+      "source": "mods/better-auto-mechanics/42/media/lua/client/better-auto-mechanics/hooks.lua",
+      "sha256": "05a2ff58c3038722073105034f6965ea8c8ec43fcc6131d3be6a81fd79b71488",
+      "changes": [
+        {
+          "line": 128,
+          "text": "DBG: Part ID:",
+          "key": "UI_HordeCoopRU_better_auto_mechanics_DbgPartId"
+        },
+        {
+          "line": 129,
+          "text": "DBG: Can Gain Part XP:",
+          "key": "UI_HordeCoopRU_better_auto_mechanics_DbgCanGainPartXp"
+        }
+      ]
+    }
+  ]
+}

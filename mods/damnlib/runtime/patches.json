@@ -1,0 +1,37 @@
+{
+  "id": "HordeCoopRU_damnlib",
+  "require": "damnlib",
+  "files": [
+    {
+      "source": "mods/damnlib/42.20/media/lua/server/Crafting/DAMN_damnCraft.lua",
+      "sha256": "3d5107dd63f2b9d59f3e95093706743bafbffac9cd587229b815feb03a2835e7",
+      "changes": [
+        {
+          "line": 679,
+          "text": "Plaster Mold",
+          "key": "UI_HordeCoopRU_damnlib_PlasterMold"
+        },
+        {
+          "line": 702,
+          "text": "Negative Mold",
+          "key": "UI_HordeCoopRU_damnlib_NegativeMold"
+        },
+        {
+          "line": 717,
+          "text": "What did i expect?",
+          "key": "UI_HordeCoopRU_damnlib_WhatDidIExpect"
+        },
+        {
+          "line": 718,
+          "text": "Failed mess",
+          "key": "UI_HordeCoopRU_damnlib_FailedMess"
+        },
+        {
+          "line": 722,
+          "text": "in Negative Filled Mold",
+          "key": "UI_HordeCoopRU_damnlib_InNegativeFilledMold"
+        }
+      ]
+    }
+  ]
+}

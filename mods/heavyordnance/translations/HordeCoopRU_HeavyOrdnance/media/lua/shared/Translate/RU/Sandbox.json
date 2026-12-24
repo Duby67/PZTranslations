@@ -1,0 +1,5 @@
+{
+  "Sandbox_HeavyOrdnance": "Gunworks — Тяжёлое вооружение",
+  "Sandbox_HeavyOrdnance_LootMultiplier": "Множитель частоты появления оружия",
+  "Sandbox_HeavyOrdnance_LootMultiplier_tooltip": "Как часто оружие Heavy Ordnance попадается в мире, машинах и сумках. 1,0 — обычная частота. Чем выше значение, тем чаще встречается оружие. При 0 мод не добавляет оружие в добычу."
+}

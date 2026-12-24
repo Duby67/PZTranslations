@@ -1,0 +1,14 @@
+{
+  "Sandbox_rSemiTruck_CarTrailerSpawns": "Появление автовозов",
+  "Sandbox_rSemiTruck_CarTrailerSpawns_tooltip": "Разрешает появление автовозов в обычных и фиксированных зонах появления транспорта. При отключении автовозы не появляются.",
+  "Sandbox_rSemiTruck_ContainerSpawns": "Появление контейнеров",
+  "Sandbox_rSemiTruck_ContainerSpawns_tooltip": "Разрешает появление контейнеров в обычных и фиксированных зонах появления транспорта. При отключении контейнеры не появляются.",
+  "Sandbox_rSemiTruck_ContainerTrailerSpawns": "Появление полуприцепов-контейнеровозов",
+  "Sandbox_rSemiTruck_ContainerTrailerSpawns_tooltip": "Разрешает появление контейнеровозов в обычных и фиксированных зонах появления транспорта. При отключении контейнеровозы не появляются.",
+  "Sandbox_rSemiTruck_MilitaryLootLevel": "Количество военной добычи",
+  "Sandbox_rSemiTruck_MilitaryLootLevel_option1": "Нет",
+  "Sandbox_rSemiTruck_MilitaryLootLevel_option2": "Мало (25%%)",
+  "Sandbox_rSemiTruck_MilitaryLootLevel_option3": "Средне (50%%)",
+  "Sandbox_rSemiTruck_MilitaryLootLevel_option4": "Много (по умолчанию)",
+  "Sandbox_rSemiTruck_MilitaryLootLevel_tooltip": "Определяет количество дополнительного оружия, боеприпасов и оружейных деталей в военных W900.<br>Много — полный комплект (по умолчанию), средне — 50%%, мало — 25%%, нет — без дополнительной добычи."
+}

@@ -1,0 +1,21 @@
+{
+  "UI_HordeCoopRU_phunsprinters2_Dark": "Темнота:",
+  "UI_HordeCoopRU_phunsprinters2_LightLevel": "- Освещённость:",
+  "UI_HordeCoopRU_phunsprinters2_FogDensity": "- Плотность тумана:",
+  "UI_HordeCoopRU_phunsprinters2_Env": "Окружение",
+  "UI_HordeCoopRU_phunsprinters2_BaseRisk": "- Базовый риск:",
+  "UI_HordeCoopRU_phunsprinters2_MaxRisk": "- Максимальный риск:",
+  "UI_HordeCoopRU_phunsprinters2_MoonPhase": "- Фаза луны:",
+  "UI_HordeCoopRU_phunsprinters2_MoonMultiplier": "- Лунный множитель:",
+  "UI_HordeCoopRU_phunsprinters2_Light": "- Освещённость:",
+  "UI_HordeCoopRU_phunsprinters2_Fog": "- Туман:",
+  "UI_HordeCoopRU_phunsprinters2_Adjusted": "- С поправкой:",
+  "UI_HordeCoopRU_phunsprinters2_SpawningMode": "Режим появления",
+  "UI_HordeCoopRU_phunsprinters2_Sprinting": "- Бег:",
+  "UI_HordeCoopRU_phunsprinters2_Settings": "Настройки",
+  "UI_HordeCoopRU_phunsprinters2_DarknessLevel": "- Уровень темноты:",
+  "UI_HordeCoopRU_phunsprinters2_Mode": "- Режим:",
+  "UI_HordeCoopRU_phunsprinters2_Dawn": "- Рассвет:",
+  "UI_HordeCoopRU_phunsprinters2_Dusk": "- Сумерки:",
+  "UI_HordeCoopRU_phunsprinters2_Unknown": "Неизвестная зона"
+}

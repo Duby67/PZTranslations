@@ -1,0 +1,23 @@
+{
+  "UI_LTSProneMessage_ICantDoThis": "Лёжа так не получится.",
+  "UI_LTSProneMessage_ICantDoThisCrawling": "Не могу сделать это на ходу ползком.",
+  "UI_LTSProneMessage_ICantEquipMeleeWhileProne": "Из такого оружия лёжа не выстрелить.",
+  "UI_LTS_Error01": "Ошибка 01. Повреждены данные мода Lethal Stealth",
+  "UI_LTS_toolti_hud_AimBonusPlayer": "Бонус к точности (%1)",
+  "UI_LTS_tooltip_hud_AimTypeBonusProne": "Положение лёжа",
+  "UI_LTS_tooltip_hud_AimTypeBonusSneaking": "Пригнувшись",
+  "UI_LTS_tooltipxp_AimBonusPlayer": "Бонус (%1)",
+  "UI_LTS_tooltipxp_AimPointsLeft": "Требуется очков: %1",
+  "UI_LTS_tooltipxp_AimTypeBonusProne": "Положение лёжа",
+  "UI_LTS_tooltipxp_AimTypeBonusSneaking": "Пригнувшись",
+  "UI_options_SMP_LethalStealth_HudSize": "Размер индикатора позы",
+  "UI_options_SMP_LethalStealth_HudSize_tooltip": "Чем выше значение, тем крупнее индикатор позы. <LINE>Рекомендуется: <RGB:0,1,0> <SPACE>[100]",
+  "UI_options_SMP_LethalStealth_PronekeyBind": "Лечь",
+  "UI_options_SMP_LethalStealth_PronekeyBind_tooltip": "Назначает клавишу перехода в положение лёжа.",
+  "UI_options_SMP_LethalStealth_ShowContextualMenu": "Показывать в контекстном меню",
+  "UI_options_SMP_LethalStealth_ShowContextualMenu_tooltip": "Показывать команду «Лечь» в контекстном меню. <LINE>Рекомендуется: <RGB:0,1,0> <SPACE>[Вкл.]",
+  "UI_options_SMP_LethalStealth_ShowHud": "Показывать индикатор позы",
+  "UI_options_SMP_LethalStealth_ShowHud_tooltip": "Показывать индикатор позы. <LINE>Рекомендуется: <RGB:0,1,0> <SPACE>[Вкл.]",
+  "UI_options_SMP_LethalStealth_TransparencyHud": "Прозрачность индикатора позы (%)",
+  "UI_options_SMP_LethalStealth_TransparencyHud_tooltip": "Чем выше значение, тем прозрачнее индикатор. <LINE>Рекомендуется: <RGB:0,1,0> <SPACE>[35%]"
+}

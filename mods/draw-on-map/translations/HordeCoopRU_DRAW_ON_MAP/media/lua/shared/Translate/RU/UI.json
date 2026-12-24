@@ -1,0 +1,7 @@
+{
+  "UI_DrawOnMap_Draw": "Рисовать",
+  "UI_DrawOnMap_Line": "Линия",
+  "UI_DrawOnMap_Erase": "Стереть",
+  "UI_DrawOnMap_Thickness": "Толщина",
+  "UI_DrawOnMap_Fill": "Заливка"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "HordeCoopRU_85chevyStepVan",
+  "require": "85chevyStepVan",
+  "files": [
+    {
+      "source": "mods/85chevyStepVan/42.13/media/lua/client/85chevyStepVan_PartInfo.lua",
+      "sha256": "19a954923ec8f476d0b5a280d8e4fde394d0bad407f69ee1ec588e8fc85098bc",
+      "changes": [
+        {
+          "line": 10,
+          "text": "<ORANGE> Remove Spare Tires, Gas Can, Tent and Generator to be able to uninstall this part.",
+          "key": "UI_HordeCoopRU_85chevyStepVan_OrangeRemoveSpareTiresGasCanTentAndGeneratorTo"
+        }
+      ]
+    }
+  ]
+}

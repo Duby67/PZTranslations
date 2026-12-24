@@ -1,0 +1,19 @@
+{
+  "UI_StarlitLibrary_Options_DebugMenuKey": "Открыть меню отладки",
+  "UI_StarlitLibrary_Options_DebugMenuKey_tooltip": "Клавиша для открытия меню отладки Starlit Library.",
+  "UI_StarlitLibrary": "Библиотека Starlit",
+  "UI_HordeCoopRU_StarlitLibrary_DSeconds": "%d сек.",
+  "UI_HordeCoopRU_StarlitLibrary_DMinutes": "%d мин.",
+  "UI_HordeCoopRU_StarlitLibrary_DHours": "%d ч",
+  "UI_HordeCoopRU_StarlitLibrary_DDays": "%d дн.",
+  "UI_HordeCoopRU_StarlitLibrary_DWeeks": "%d нед.",
+  "UI_HordeCoopRU_StarlitLibrary_DMonths": "%d мес.",
+  "UI_HordeCoopRU_StarlitLibrary_DYears": "%d г.",
+  "UI_HordeCoopRU_StarlitLibrary_Shorts": "%d с",
+  "UI_HordeCoopRU_StarlitLibrary_Shortm": "%d мин",
+  "UI_HordeCoopRU_StarlitLibrary_Shorth": "%d ч",
+  "UI_HordeCoopRU_StarlitLibrary_Shortd": "%d дн.",
+  "UI_HordeCoopRU_StarlitLibrary_Shortw": "%d нед.",
+  "UI_HordeCoopRU_StarlitLibrary_Shortmo": "%d мес.",
+  "UI_HordeCoopRU_StarlitLibrary_Shorty": "%d г."
+}

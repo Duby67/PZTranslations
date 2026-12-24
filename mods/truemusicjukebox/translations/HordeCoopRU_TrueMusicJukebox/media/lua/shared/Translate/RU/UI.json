@@ -1,0 +1,8 @@
+{
+  "UI_TrueMusicJukebox_options_invertToggleIconFeedback": "Инвертировать значки переключателей",
+  "UI_TrueMusicJukebox_options_invertToggleIconFeedback_tooltip": "По умолчанию значки переключателей в меню показывают текущее состояние настройки. Включите эту опцию, чтобы увидеть, каким оно станет после нажатия кнопки.",
+  "UI_TrueMusicJukebox_options_pageTitle": "МУЗЫКАЛЬНЫЙ АВТОМАТ TRUE MUSIC",
+  "UI_trait_JukeboxHero": "Герой музыкального автомата",
+  "UI_trait_JukeboxHeroDesc": "Боги музыки попробуют подарить вам стартовый набор для музыкального автомата и несколько записей. Устройте вечеринку с теми, кто ещё жив! Учтите, что владелец сервера может запретить такие подарки.",
+  "UI_TrueMusicJukebox_extraTrueMusic": "Дополнительная музыка True Music"
+}

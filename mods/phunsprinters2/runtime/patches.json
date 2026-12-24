@@ -1,0 +1,122 @@
+{
+  "id": "HordeCoopRU_phunsprinters2",
+  "require": "phunsprinters2",
+  "files": [
+    {
+      "source": "mods/PhunSprinters2/common/media/lua/client/PhunSprinters/ui/container.lua",
+      "sha256": "01e6ff63d791183869a1afa37577a1ce2e8d20f86cec9cea2f5b0c2eb19d3ddf",
+      "changes": [
+        {
+          "line": 39,
+          "text": "Dark:",
+          "key": "UI_HordeCoopRU_phunsprinters2_Dark"
+        },
+        {
+          "line": 41,
+          "text": "- Light level:",
+          "key": "UI_HordeCoopRU_phunsprinters2_LightLevel"
+        },
+        {
+          "line": 42,
+          "text": "- Fog density:",
+          "key": "UI_HordeCoopRU_phunsprinters2_FogDensity"
+        },
+        {
+          "line": 56,
+          "text": "Unknown",
+          "key": "UI_HordeCoopRU_phunsprinters2_Unknown"
+        },
+        {
+          "line": 82,
+          "text": "Dark:",
+          "key": "UI_HordeCoopRU_phunsprinters2_Dark"
+        },
+        {
+          "line": 84,
+          "text": "- Light level:",
+          "key": "UI_HordeCoopRU_phunsprinters2_LightLevel"
+        },
+        {
+          "line": 85,
+          "text": "- Fog density:",
+          "key": "UI_HordeCoopRU_phunsprinters2_FogDensity"
+        },
+        {
+          "line": 95,
+          "text": "Env",
+          "key": "UI_HordeCoopRU_phunsprinters2_Env"
+        },
+        {
+          "line": 97,
+          "text": "- Base risk:",
+          "key": "UI_HordeCoopRU_phunsprinters2_BaseRisk"
+        },
+        {
+          "line": 98,
+          "text": "- Max Risk:",
+          "key": "UI_HordeCoopRU_phunsprinters2_MaxRisk"
+        },
+        {
+          "line": 99,
+          "text": "- Moon Phase:",
+          "key": "UI_HordeCoopRU_phunsprinters2_MoonPhase"
+        },
+        {
+          "line": 100,
+          "text": "- Moon Multiplier:",
+          "key": "UI_HordeCoopRU_phunsprinters2_MoonMultiplier"
+        },
+        {
+          "line": 101,
+          "text": "- Light:",
+          "key": "UI_HordeCoopRU_phunsprinters2_Light"
+        },
+        {
+          "line": 102,
+          "text": "- Fog:",
+          "key": "UI_HordeCoopRU_phunsprinters2_Fog"
+        },
+        {
+          "line": 103,
+          "text": "- Adjusted:",
+          "key": "UI_HordeCoopRU_phunsprinters2_Adjusted"
+        },
+        {
+          "line": 105,
+          "text": "Spawning mode",
+          "key": "UI_HordeCoopRU_phunsprinters2_SpawningMode"
+        },
+        {
+          "line": 106,
+          "text": "- sprinting:",
+          "key": "UI_HordeCoopRU_phunsprinters2_Sprinting"
+        },
+        {
+          "line": 107,
+          "text": "Settings",
+          "key": "UI_HordeCoopRU_phunsprinters2_Settings"
+        },
+        {
+          "line": 108,
+          "text": "- Darkness Level:",
+          "key": "UI_HordeCoopRU_phunsprinters2_DarknessLevel"
+        },
+        {
+          "line": 109,
+          "text": "- Mode:",
+          "key": "UI_HordeCoopRU_phunsprinters2_Mode"
+        },
+        {
+          "line": 110,
+          "text": "- Dawn:",
+          "key": "UI_HordeCoopRU_phunsprinters2_Dawn"
+        },
+        {
+          "line": 111,
+          "text": "- Dusk:",
+          "key": "UI_HordeCoopRU_phunsprinters2_Dusk"
+        }
+      ]
+    }
+  ]
+}

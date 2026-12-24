@@ -1,0 +1,11 @@
+{
+  "UI_options_MFColor_BGColor": "Вычислять цвета",
+  "UI_options_MFColor_BGColor_tooltip": "Требуется для изменения стандартных цветов. <LINE> Отключите для совместимости с некоторыми модами. <LINE> По умолчанию включено.",
+  "UI_options_MFColor_Title": "Индикаторы состояний из модов",
+  "UI_options_MFColor_background": "Показывать фон",
+  "UI_options_MFColor_background_tooltip": "Влияет только на индикаторы состояний из модов. <LINE> По умолчанию включено.",
+  "UI_options_MFColor_border": "Показывать рамки",
+  "UI_options_MFColor_border_tooltip": "Влияет только на индикаторы состояний из модов. <LINE> По умолчанию включено.",
+  "UI_options_MFColor_grayPicker": "Базовый цвет фона",
+  "UI_options_MFColor_grayPicker_tooltip": "Влияет на стандартные индикаторы состояний и добавленные модами. <LINE> На белом фоне проще различать цвета. <LINE> По умолчанию — белый. <LINE> В основной игре — серый."
+}

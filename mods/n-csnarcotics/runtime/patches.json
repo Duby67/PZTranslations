@@ -1,0 +1,52 @@
+{
+  "id": "HordeCoopRU_N_CsNarcotics",
+  "require": "N&CsNarcotics",
+  "files": [
+    {
+      "source": "mods/N&C's Narcotics/42/media/lua/server/NnC_OnEat.lua",
+      "sha256": "69b304cb6fc61d41b2c70a36267277555baa114a5f76024f59a13b6f6a07b567",
+      "changes": [
+        {
+          "line": 5,
+          "text": "I better stop before I get addicted...",
+          "key": "UI_HordeCoopRU_N_CsNarcotics_IBetterStopBeforeIGetAddicted"
+        },
+        {
+          "line": 6,
+          "text": "I'm liking this stuff a little too much...",
+          "key": "UI_HordeCoopRU_N_CsNarcotics_IMLikingThisStuffALittleTooMuch"
+        },
+        {
+          "line": 7,
+          "text": "This is getting out of hand...",
+          "key": "UI_HordeCoopRU_N_CsNarcotics_ThisIsGettingOutOfHand"
+        },
+        {
+          "line": 8,
+          "text": "Maybe I should take a break...",
+          "key": "UI_HordeCoopRU_N_CsNarcotics_MaybeIShouldTakeABreak"
+        },
+        {
+          "line": 12,
+          "text": "This stuff is highly addictive...",
+          "key": "UI_HordeCoopRU_N_CsNarcotics_ThisStuffIsHighlyAddictive"
+        },
+        {
+          "line": 13,
+          "text": "I better be careful with this stuff...",
+          "key": "UI_HordeCoopRU_N_CsNarcotics_IBetterBeCarefulWithThisStuff"
+        },
+        {
+          "line": 16,
+          "text": "I better be careful not to OD...",
+          "key": "UI_HordeCoopRU_N_CsNarcotics_IBetterBeCarefulNotToOd"
+        },
+        {
+          "line": 17,
+          "text": "To OD or get eaten by Zombies...",
+          "key": "UI_HordeCoopRU_N_CsNarcotics_ToOdOrGetEatenByZombies"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "IGUI_ProxInv_Context_ForceSelectOff": "Закрепить выбор",
+  "IGUI_ProxInv_Context_ForceSelectOn": "Снять закрепление",
+  "IGUI_ProxInv_Context_HighlightOff": "Включить подсветку",
+  "IGUI_ProxInv_Context_HighlightOn": "Отключить подсветку",
+  "IGUI_ProxInv_Context_ToggleOff": "Включить",
+  "IGUI_ProxInv_Context_ToggleOn": "Выключить",
+  "IGUI_ProxInv_InventoryName": "Предметы рядом",
+  "IGUI_ProxInv_Text_ForceSelectOff": "Выбор не закреплён",
+  "IGUI_ProxInv_Text_ForceSelectOn": "Выбор закреплён",
+  "IGUI_ProxInv_Tooltip_ToggleOff": "Отключено. Щёлкните правой кнопкой для настройки",
+  "IGUI_ProxInv_Tooltip_ToggleOn": "Щёлкните правой кнопкой для настройки"
+}

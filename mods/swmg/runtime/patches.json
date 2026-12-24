@@ -1,0 +1,57 @@
+{
+  "id": "HordeCoopRU_SWMG",
+  "require": "SWMG",
+  "files": [
+    {
+      "source": "mods/Gunworks_gang_framework/42.13/media/lua/shared/WeaponSystems/Utils/Underbarrel.lua",
+      "sha256": "644ef8ab3a3ba7de85cdd694107f09ea5c6ae112c1903e8f5e75e400aa63b470",
+      "changes": [
+        {
+          "line": 577,
+          "text": "Using underbarrel weapon",
+          "key": "UI_HordeCoopRU_SWMG_UsingUnderbarrelWeapon",
+          "pass_key": true
+        },
+        {
+          "line": 577,
+          "text": "Using main weapon",
+          "key": "UI_HordeCoopRU_SWMG_UsingMainWeapon",
+          "pass_key": true
+        },
+        {
+          "line": 649,
+          "text": "Using underbarrel weapon",
+          "key": "UI_HordeCoopRU_SWMG_UsingUnderbarrelWeapon",
+          "pass_key": true
+        },
+        {
+          "line": 649,
+          "text": "Using main weapon",
+          "key": "UI_HordeCoopRU_SWMG_UsingMainWeapon",
+          "pass_key": true
+        }
+      ]
+    },
+    {
+      "source": "mods/Gunworks_gang_framework/42.13/media/lua/client/WeaponSystems/ISUI/Gunworks_ContextMenu_ISUI.lua",
+      "sha256": "aaf3b2b4c1667e6668ec55ea6e81f043b9a3690b7b541084b0f95308de48786f",
+      "changes": [
+        {
+          "line": 554,
+          "text": "Install",
+          "key": "UI_HordeCoopRU_SWMG_Install"
+        },
+        {
+          "line": 554,
+          "text": "using one",
+          "key": "UI_HordeCoopRU_SWMG_UsingOne"
+        },
+        {
+          "line": 603,
+          "text": "Select an installation outcome for",
+          "key": "UI_HordeCoopRU_SWMG_SelectAnInstallationOutcomeFor"
+        }
+      ]
+    }
+  ]
+}

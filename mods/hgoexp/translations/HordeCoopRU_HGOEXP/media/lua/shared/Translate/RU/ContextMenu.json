@@ -1,0 +1,13 @@
+{
+  "ContextMenu_PBP_Feed": "Поместить %1 в голубятню",
+  "ContextMenu_PBP_FeedBird": "Покормить голубя (%1)",
+  "ContextMenu_PBP_Open": "Открыть голубятню",
+  "ContextMenu_PBP_Rename": "Переименовать",
+  "ContextMenu_PBP_RenamePrompt": "Название голубятни:",
+  "ContextMenu_PBP_Send": "Отправить",
+  "ContextMenu_PBP_SendHome": "Отправить голубя домой",
+  "ContextMenu_PBP_SendTo": "Отправить голубя в…",
+  "ContextMenu_PBP_SetFree": "Отпустить голубя на волю",
+  "ContextMenu_PBP_Water": "Наполнить поилку из %1",
+  "ContextMenu_PBP_WaterBird": "Напоить голубя из %1"
+}

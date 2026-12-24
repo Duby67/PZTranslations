@@ -1,0 +1,6 @@
+{
+  "IGUI_ELV_Blocked": "На этом этаже двери не открываются.",
+  "IGUI_ELV_NoPower": "Лифт обесточен.",
+  "IGUI_ELV_OutOfService": "Лифт не работает.",
+  "IGUI_ELV_YouAreHere": "Вы уже на этом этаже."
+}

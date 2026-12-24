@@ -1,0 +1,21 @@
+{
+  "Base.AxleModernTire2": "Ось с четырьмя спортивными шинами",
+  "Base.AxleNormalTire2": "Ось с четырьмя стандартными шинами",
+  "Base.AxleOldTire2": "Ось с четырьмя бюджетными шинами",
+  "Base.DoubleModernTire2": "Спортивные сдвоенные шины",
+  "Base.DoubleNormalTire2": "Стандартные сдвоенные шины",
+  "Base.DoubleOldTire2": "Бюджетные сдвоенные шины",
+  "Base.SemiTrailerArmor2": "Броня полуприцепа",
+  "Base.SemiTruckArmorDoor_Item2": "Броня двери W900",
+  "Base.SemiTruckArmorFront_Item2": "Передняя броня W900",
+  "Base.SemiTruckArmorRear_Item2": "Задняя броня W900",
+  "Base.SemiTruckArmorTires_Item2": "Цепи на колёса W900",
+  "Base.SemiTruckBullbar_Item2": "Кенгурятник W900",
+  "Base.Tank125_2": "Топливный бак на 125 л",
+  "Base.Tank2000W_2": "Бак для воды на 2000 л",
+  "Base.Tank2000_2": "Топливный бак на 2000 л",
+  "Base.TransportFreezerSystem": "Морозильная установка",
+  "Convert_KI5Tire_To_Vanilla": "Переделать шину KI5 в стандартную для W900",
+  "Craft_Freezer_System": "Изготовить морозильную установку W900",
+  "Rotators.Tank125_2": "Топливный бак на 125 л"
+}

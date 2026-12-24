@@ -1,0 +1,15 @@
+{
+  "IGUI_VehicleName90fordF350SWAT": "Ford F350 S.W.A.T. (1990 г.)",
+  "IGUI_VehicleName90fordF350ambulance": "Ford F350 Ambulance (1990 г.)",
+  "IGUI_VehiclePartF350RightStorage": "Правый отсек",
+  "IGUI_VehiclePartTrunkDoorCorner": "Крышки угловых отсеков",
+  "IGUI_VehiclePartTrunkDoorRightA": "Крышка правого отсека",
+  "IGUI_VehiclePartF350InsideFrontStorage": "Передний отсек салона",
+  "IGUI_VehiclePartF350InsideLeftStorage": "Левый отсек салона",
+  "IGUI_VehiclePartF350InsideRightBottomStorage": "Нижний правый отсек салона",
+  "IGUI_VehiclePartF350InsideRightTopStorage": "Верхний правый отсек салона",
+  "IGUI_VehiclePartF350LowCornerStorage": "Нижний угловой отсек",
+  "IGUI_VehiclePartF350LowStorage": "Нижний левый отсек",
+  "IGUI_VehiclePartF350RearStorage": "Верхний угловой отсек",
+  "IGUI_VehiclePartF350TallStorage": "Высокий левый шкаф"
+}

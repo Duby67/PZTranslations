@@ -1,0 +1,17 @@
+{
+  "id": "HordeCoopRU_80manKat1",
+  "require": "80manKat1",
+  "files": [
+    {
+      "source": "mods/80manKat1/42.20/media/lua/client/80manKat1_PartInfo.lua",
+      "sha256": "702b73b19eeac57dd624586faeb08a56f09f47c74b2dc951981642c749bf41cf",
+      "changes": [
+        {
+          "line": 10,
+          "text": "<ORANGE> Remove Gas Can, Tent and Generator to be able to uninstall this part.",
+          "key": "UI_HordeCoopRU_80manKat1_OrangeRemoveGasCanTentAndGeneratorToBeAble"
+        }
+      ]
+    }
+  ]
+}

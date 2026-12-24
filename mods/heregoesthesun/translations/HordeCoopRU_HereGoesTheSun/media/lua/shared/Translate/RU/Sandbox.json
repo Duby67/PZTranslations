@@ -1,0 +1,12 @@
+{
+  "Sandbox_HGTS": "Солнечные лучи и грозы",
+  "Sandbox_HereGoesTheSun_EnableGodRays": "Показывать солнечные лучи",
+  "Sandbox_HereGoesTheSun_EnableGodRays_Tooltip": "На рассвете и закате появляются лучи. Их направление зависит от положения солнца.",
+  "Sandbox_HereGoesTheSun_EnableStormMood": "Менять освещение во время грозы",
+  "Sandbox_HereGoesTheSun_EnableStormMood_Tooltip": "Во время грозы освещение плавно темнеет, а краски становятся менее насыщенными.",
+  "Sandbox_HereGoesTheSun_StormMoodPreset": "Обесцвечивание во время грозы",
+  "Sandbox_HereGoesTheSun_StormMoodPreset_Tooltip": "Выберите силу эффекта. В режиме «Ночь живых мертвецов» изображение становится чёрно-белым.",
+  "Sandbox_HereGoesTheSun_StormMoodPreset_option1": "Слабое",
+  "Sandbox_HereGoesTheSun_StormMoodPreset_option2": "Обычное (рекомендуется)",
+  "Sandbox_HereGoesTheSun_StormMoodPreset_option3": "Ночь живых мертвецов"
+}
