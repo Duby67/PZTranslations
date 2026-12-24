@@ -30,7 +30,6 @@
 - Tomb's Wardrobe - Alternative
 - Vanilla Clothing Expansion
 - zRe Apo Modern Armor
-- zRe Apo Ponchos
 
 ### Персонаж, навыки и здоровье
 
