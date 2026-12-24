@@ -98,7 +98,6 @@ mods/<slug>/
 - [DG_MIVehicles](dg-mivehicles/)
 - [DRAW_ON_MAP](draw-on-map/)
 - [DynamicHordeEventsB42](dynamichordeeventsb42/)
-- [EFTBP](eftbp/)
 - [Elevators](elevators/)
 - [FunctionalGutters](functionalgutters/)
 - [FWOBenchPressTreadmill / FWOFitnessWorkoutOverhaul](fwobenchpresstreadmill/)
