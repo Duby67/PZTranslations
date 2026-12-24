@@ -4,6 +4,6 @@
 
 ## GunsOfMarz
 
-ID перевода — `HordeCoopRU_GunsOfMarz`. Версия — 0.2.2. Статус при переносе — К тестированию. Осталось ключей — 0, на проверку — 0.
+ID перевода — `HordeCoopRU_GunsOfMarz`. Версия — 0.2.3. Статус при переносе — К тестированию. Осталось ключей — 0, на проверку — 0.
 
-Для полной работы требуется адаптация оригинального файла `media/lua/client/MarzWeapons/CustomItemTooltips.lua`.
+[Локальная сборка Lua](../../docs/LUA.md) — `uv run --locked python tools/build_lua.py gunsofmarz`. Требуется проверка в игре.

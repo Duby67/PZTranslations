@@ -1,0 +1,127 @@
+{
+  "id": "HordeCoopRU_PushVehicle",
+  "require": "PushVehicle",
+  "files": [
+    {
+      "source": "mods/PushVehicle/42/media/lua/client/PushVehicle/PushVehicle_ContextMenu.lua",
+      "sha256": "4981a66050ebd0f17e2715697dd5203616af7d8a827d2e353400ac957b1cf622",
+      "changes": [
+        {
+          "line": 413,
+          "text": "No vehicle.",
+          "key": "UI_HordeCoopRU_PushVehicle_NoVehicle"
+        },
+        {
+          "line": 417,
+          "text": "Exit the vehicle first.",
+          "key": "UI_HordeCoopRU_PushVehicle_ExitTheVehicleFirst"
+        },
+        {
+          "line": 421,
+          "text": "Vehicle is unavailable.",
+          "key": "UI_HordeCoopRU_PushVehicle_VehicleIsUnavailable"
+        },
+        {
+          "line": 425,
+          "text": "The vehicle must be stationary.",
+          "key": "UI_HordeCoopRU_PushVehicle_TheVehicleMustBeStationary"
+        },
+        {
+          "line": 432,
+          "text": "This vehicle exceeds the",
+          "key": "UI_HordeCoopRU_PushVehicle_ThisVehicleExceedsThe"
+        },
+        {
+          "line": 434,
+          "text": "kg weight limit.",
+          "key": "UI_HordeCoopRU_PushVehicle_KgWeightLimit"
+        },
+        {
+          "line": 440,
+          "text": "Stand at the front/rear, or near the front/rear of either side.",
+          "key": "UI_HordeCoopRU_PushVehicle_StandAtTheFrontRearOrNearTheFrontRear"
+        },
+        {
+          "line": 442,
+          "text": "Stand at the front or rear of the vehicle.",
+          "key": "UI_HordeCoopRU_PushVehicle_StandAtTheFrontOrRearOfTheVehicle"
+        },
+        {
+          "line": 446,
+          "text": "You are too exhausted to push the vehicle.",
+          "key": "UI_HordeCoopRU_PushVehicle_YouAreTooExhaustedToPushTheVehicle"
+        },
+        {
+          "line": 452,
+          "text": "Wait",
+          "key": "UI_HordeCoopRU_PushVehicle_Wait"
+        },
+        {
+          "line": 453,
+          "text": "seconds before pushing again.",
+          "key": "UI_HordeCoopRU_PushVehicle_SecondsBeforePushingAgain"
+        },
+        {
+          "line": 512,
+          "text": "Easy",
+          "key": "UI_HordeCoopRU_PushVehicle_Easy"
+        },
+        {
+          "line": 514,
+          "text": "Moderate",
+          "key": "UI_HordeCoopRU_PushVehicle_Moderate"
+        },
+        {
+          "line": 516,
+          "text": "Hard",
+          "key": "UI_HordeCoopRU_PushVehicle_Hard"
+        },
+        {
+          "line": 518,
+          "text": "Very Hard",
+          "key": "UI_HordeCoopRU_PushVehicle_VeryHard"
+        },
+        {
+          "line": 534,
+          "text": "Push the vehicle using your Strength.",
+          "key": "UI_HordeCoopRU_PushVehicle_PushTheVehicleUsingYourStrength"
+        },
+        {
+          "line": 535,
+          "text": "<LINE> Strength:",
+          "key": "UI_HordeCoopRU_PushVehicle_LineStrength"
+        },
+        {
+          "line": 536,
+          "text": "<LINE> Vehicle weight: ~",
+          "key": "UI_HordeCoopRU_PushVehicle_LineVehicleWeight"
+        },
+        {
+          "line": 536,
+          "text": "kg",
+          "key": "UI_HordeCoopRU_PushVehicle_Kg"
+        },
+        {
+          "line": 537,
+          "text": "<LINE> Push effort:",
+          "key": "UI_HordeCoopRU_PushVehicle_LinePushEffort"
+        },
+        {
+          "line": 759,
+          "text": "Stand at the front/rear, or near the front/rear of either side.",
+          "key": "UI_HordeCoopRU_PushVehicle_StandAtTheFrontRearOrNearTheFrontRear"
+        },
+        {
+          "line": 760,
+          "text": "Stand at the front or rear of the vehicle.",
+          "key": "UI_HordeCoopRU_PushVehicle_StandAtTheFrontOrRearOfTheVehicle"
+        },
+        {
+          "line": 782,
+          "text": "The vehicle cannot be pushed right now.",
+          "key": "UI_HordeCoopRU_PushVehicle_TheVehicleCannotBePushedRightNow"
+        }
+      ]
+    }
+  ]
+}

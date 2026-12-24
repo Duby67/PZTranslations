@@ -6,4 +6,4 @@
 
 ID перевода — `HordeCoopRU_85chevyStepVan`. Версия — 0.2.2. Статус при переносе — К тестированию. Осталось ключей — 0, на проверку — 0.
 
-Для полной работы требуется адаптация оригинального файла `media/lua/client/85chevyStepVan_PartInfo.lua`.
+[Локальная сборка Lua](../../docs/LUA.md) — `uv run --locked python tools/build_lua.py 85chevystepvan`. Требуется проверка в игре.

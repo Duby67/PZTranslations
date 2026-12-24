@@ -6,4 +6,4 @@
 
 ID перевода — `HordeCoopRU_FunctionalGutters`. Версия — 0.2.2. Статус при переносе — К тестированию. Осталось ключей — 0, на проверку — 0.
 
-Для полной работы требуется адаптация оригинального файла `media/lua/client/FG_UI_GutterInfoPanel.lua`.
+[Локальная сборка Lua](../../docs/LUA.md) — `uv run --locked python tools/build_lua.py functionalgutters`. Требуется проверка в игре.

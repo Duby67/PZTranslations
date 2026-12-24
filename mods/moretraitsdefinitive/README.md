@@ -6,4 +6,4 @@
 
 ID перевода — `HordeCoopRU_moreTraitsDefinitive`. Версия — 0.1.0. Статус при переносе — К тестированию. Осталось ключей — 0, на проверку — 0.
 
-Для полной работы требуется адаптация оригинального файла `media/lua/client/MT_PZAPIOptions.lua`.
+[Локальная сборка Lua](../../docs/LUA.md) — `uv run --locked python tools/build_lua.py moretraitsdefinitive`. Требуется проверка в игре.

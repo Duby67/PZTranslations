@@ -1,0 +1,55 @@
+{
+  "id": "HordeCoopRU_rSemiTruck",
+  "require": "rSemiTruck",
+  "files": [
+    {
+      "source": "mods/rSemiTruck/common/media/lua/client/MSW_ISVehicleMenu.lua",
+      "sha256": "b80ca1067010da7f63ab9749e5909cbeb67822fc24c4c340b6a4e889d2403818",
+      "changes": [
+        {
+          "line": 495,
+          "text": "(kein Platz)",
+          "key": "UI_HordeCoopRU_rSemiTruck_KeinPlatz"
+        }
+      ]
+    },
+    {
+      "source": "mods/rSemiTruck/common/media/lua/server/MSW_Common_Commands.lua",
+      "sha256": "479104b274832758305249ce9a838c921a1f6bed8de2c666808757e2b3228ed1",
+      "changes": [
+        {
+          "line": 1837,
+          "text": "You are not allowed to tow this claimed trailer.",
+          "key": "UI_HordeCoopRU_rSemiTruck_YouAreNotAllowedToTowThisClaimedTrailer"
+        },
+        {
+          "line": 2280,
+          "text": "You are not allowed to load this claimed vehicle.",
+          "key": "UI_HordeCoopRU_rSemiTruck_YouAreNotAllowedToLoadThisClaimedVehicle"
+        }
+      ]
+    },
+    {
+      "source": "mods/rSemiTruck/common/media/lua/shared/TimedActions/ISTakeFluidFromW900Cistern.lua",
+      "sha256": "0718675c4a39e89dc1c21e49e989a1660a55a5a3b60f4b50775b445ac221bdfe",
+      "changes": [
+        {
+          "line": 331,
+          "text": "Drain Cistern",
+          "key": "UI_HordeCoopRU_rSemiTruck_DrainCistern"
+        }
+      ]
+    },
+    {
+      "source": "mods/rSemiTruck/common/media/lua/client/rLib.Events/Vehicle.lua",
+      "sha256": "c8f11c8b24fdabeb11fd29de0c5541a5c78842117df361a221171817b112876b",
+      "changes": [
+        {
+          "line": 186,
+          "text": "You are not allowed to tow this claimed trailer.",
+          "key": "UI_HordeCoopRU_rSemiTruck_YouAreNotAllowedToTowThisClaimedTrailer"
+        }
+      ]
+    }
+  ]
+}

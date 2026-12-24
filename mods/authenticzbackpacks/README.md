@@ -6,6 +6,4 @@
 
 ID перевода — `HordeCoopRU_AuthenticZBackpacks`. Версия — 0.2.2. Статус при переносе — К тестированию. Осталось ключей — 0, на проверку — 0.
 
-Для полной работы требуется адаптация оригинального файла `media/lua/shared/AuthenticZ_UpgradeCustomBags.lua`.
-
-Для полной работы требуется адаптация оригинального файла `media/lua/shared/AuthenticZ_UpgradeCustomBagsAction.lua`.
+[Локальная сборка Lua](../../docs/LUA.md) — `uv run --locked python tools/build_lua.py authenticzbackpacks`. Требуется проверка в игре.

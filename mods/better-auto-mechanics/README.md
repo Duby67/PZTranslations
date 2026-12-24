@@ -6,4 +6,4 @@
 
 ID перевода — `HordeCoopRU_better_auto_mechanics`. Версия — 0.2.2. Статус при переносе — К тестированию. Осталось ключей — 0, на проверку — 0.
 
-Для полной работы требуется адаптация оригинального файла `media/lua/client/better-auto-mechanics/hooks.lua`.
+[Локальная сборка Lua](../../docs/LUA.md) — `uv run --locked python tools/build_lua.py better-auto-mechanics`. Требуется проверка в игре.

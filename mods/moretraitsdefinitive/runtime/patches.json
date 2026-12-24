@@ -1,0 +1,17 @@
+{
+  "id": "HordeCoopRU_moreTraitsDefinitive",
+  "require": "moreTraitsDefinitive",
+  "files": [
+    {
+      "source": "mods/moreTraitsDefinitive/42.0/media/lua/client/MT_PZAPIOptions.lua",
+      "sha256": "65ac0b8898b3e2ab8173c49dcab6f8c65c793fc7e89ccecde9166c713d6f04c9",
+      "changes": [
+        {
+          "line": 6,
+          "text": "Changes made here are purely client-side.",
+          "key": "UI_HordeCoopRU_moreTraitsDefinitive_ChangesMadeHereArePurelyClientSide"
+        }
+      ]
+    }
+  ]
+}

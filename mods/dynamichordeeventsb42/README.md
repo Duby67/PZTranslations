@@ -6,8 +6,4 @@
 
 ID перевода — `HordeCoopRU_DynamicHordeEventsB42`. Версия — 0.2.2. Статус при переносе — К тестированию. Осталось ключей — 0, на проверку — 0.
 
-Для полной работы требуется адаптация оригинального файла `media/lua/client/DHE_Client.lua`.
-
-Для полной работы требуется адаптация оригинального файла `media/lua/client/DHE_DebugControls.lua`.
-
-Для полной работы требуется адаптация оригинального файла `media/lua/client/DHE_UI.lua`.
+[Локальная сборка Lua](../../docs/LUA.md) — `uv run --locked python tools/build_lua.py dynamichordeeventsb42`. Требуется проверка в игре.

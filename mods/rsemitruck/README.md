@@ -6,10 +6,4 @@
 
 ID перевода — `HordeCoopRU_rSemiTruck`. Версия — 0.2.2. Статус при переносе — К тестированию. Осталось ключей — 0, на проверку — 0.
 
-Для полной работы требуется адаптация оригинального файла `media/lua/client/MSW_ISVehicleMenu.lua`.
-
-Для полной работы требуется адаптация оригинального файла `media/lua/server/MSW_Common_Commands.lua`.
-
-Для полной работы требуется адаптация оригинального файла `media/lua/shared/TimedActions/ISTakeFluidFromW900Cistern.lua`.
-
-Для полной работы требуется адаптация оригинального файла `media/lua/client/rLib.Events/Vehicle.lua`.
+[Локальная сборка Lua](../../docs/LUA.md) — `uv run --locked python tools/build_lua.py rsemitruck`. Требуется проверка в игре.

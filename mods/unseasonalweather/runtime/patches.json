@@ -1,0 +1,94 @@
+{
+  "id": "HordeCoopRU_UnseasonalWeather",
+  "require": "UnseasonalWeather",
+  "files": [
+    {
+      "source": "mods/Unseasonal Weather/42.20.0/media/lua/client/UW_RadioAwareness.lua",
+      "sha256": "e5c5dff9f5a2aa88f75912027be902c7a26f0b0671ad48fe307fe07bf59a3c78",
+      "changes": [
+        {
+          "line": 13,
+          "text": "I should check the weather radio.",
+          "key": "UI_HordeCoopRU_UnseasonalWeather_IShouldCheckTheWeatherRadio"
+        },
+        {
+          "line": 30,
+          "text": "I should check the weather radio.",
+          "key": "UI_HordeCoopRU_UnseasonalWeather_IShouldCheckTheWeatherRadio"
+        }
+      ]
+    },
+    {
+      "source": "mods/Unseasonal Weather/42.20.0/media/lua/client/UW_RadioForecasting_Client.lua",
+      "sha256": "e7b0a710311447cbaa8720ee1cddbcdbfe5c840294c0b565c4b50c087cb1d297",
+      "changes": [
+        {
+          "line": 50,
+          "text": "Radio transmission received.",
+          "key": "UI_HordeCoopRU_UnseasonalWeather_RadioTransmissionReceived"
+        },
+        {
+          "line": 53,
+          "text": "Atmospheric update incoming. Stay tuned.",
+          "key": "UI_HordeCoopRU_UnseasonalWeather_AtmosphericUpdateIncomingStayTuned"
+        },
+        {
+          "line": 56,
+          "text": "Weather bulletin in progress.",
+          "key": "UI_HordeCoopRU_UnseasonalWeather_WeatherBulletinInProgress"
+        },
+        {
+          "line": 59,
+          "text": "WX scanner update.",
+          "key": "UI_HordeCoopRU_UnseasonalWeather_WxScannerUpdate"
+        },
+        {
+          "line": 62,
+          "text": "I should check the weather radio.",
+          "key": "UI_HordeCoopRU_UnseasonalWeather_IShouldCheckTheWeatherRadio"
+        },
+        {
+          "line": 64,
+          "text": "Radio transmission received.",
+          "key": "UI_HordeCoopRU_UnseasonalWeather_RadioTransmissionReceived"
+        }
+      ]
+    },
+    {
+      "source": "mods/Unseasonal Weather/42.20.0/media/lua/shared/UW_RF_Messages.lua",
+      "sha256": "55e0cb43930e6f9c36c21037e8f9a0035545d805c2733c9d04e23ccc6f28496a",
+      "changes": [
+        {
+          "line": 131,
+          "text": "Radio transmission received.",
+          "key": "UI_HordeCoopRU_UnseasonalWeather_RadioTransmissionReceived"
+        },
+        {
+          "line": 134,
+          "text": "Atmospheric update incoming. Stay tuned.",
+          "key": "UI_HordeCoopRU_UnseasonalWeather_AtmosphericUpdateIncomingStayTuned"
+        },
+        {
+          "line": 137,
+          "text": "Weather bulletin in progress.",
+          "key": "UI_HordeCoopRU_UnseasonalWeather_WeatherBulletinInProgress"
+        },
+        {
+          "line": 140,
+          "text": "WX scanner update.",
+          "key": "UI_HordeCoopRU_UnseasonalWeather_WxScannerUpdate"
+        },
+        {
+          "line": 143,
+          "text": "I should check the weather radio.",
+          "key": "UI_HordeCoopRU_UnseasonalWeather_IShouldCheckTheWeatherRadio"
+        },
+        {
+          "line": 145,
+          "text": "Radio transmission received.",
+          "key": "UI_HordeCoopRU_UnseasonalWeather_RadioTransmissionReceived"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "HordeCoopRU_MiniHealthPanel",
+  "require": "MiniHealthPanel",
+  "files": [
+    {
+      "source": "mods/MiniHealthPanel/42/media/lua/client/MiniHealth/MiniHealthTreatments.lua",
+      "sha256": "6967ce2153f1c15a66188d2de6a4908d95bccdf10c80571045b03aa0eaf189fc",
+      "changes": [
+        {
+          "line": 862,
+          "text": "No action available",
+          "key": "UI_HordeCoopRU_MiniHealthPanel_NoActionAvailable"
+        }
+      ]
+    }
+  ]
+}
