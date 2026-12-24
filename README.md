@@ -23,8 +23,6 @@
 
 ### Одежда, снаряжение и внешность
 
-- Authentic Z - Backpacks+
-- Escape From Tarkov Backpacks
 - Handlebar's Preppers
 - Spongie's Character Customisation
 - Spongie's Character Customisation - Details Pack
