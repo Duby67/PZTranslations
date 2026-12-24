@@ -87,8 +87,6 @@ mods/<slug>/
 - [98stagea](98stagea/)
 - [99fordCVPI](99fordcvpi/)
 - [amclub](amclub/)
-- [ammomaker](ammomaker/)
-- [AMMOMRUS](ammomrus/)
 - [AuthenticZBackpacks+](authenticzbackpacks/)
 - [better-auto-mechanics](better-auto-mechanics/)
 - [BetterWalkieTalkies](betterwalkietalkies/)
