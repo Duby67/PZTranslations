@@ -100,7 +100,6 @@ mods/<slug>/
 - [DynamicHordeEventsB42](dynamichordeeventsb42/)
 - [Elevators](elevators/)
 - [FunctionalGutters](functionalgutters/)
-- [FWOBenchPressTreadmill / FWOFitnessWorkoutOverhaul](fwobenchpresstreadmill/)
 - [HeavyOrdnance](heavyordnance/)
 - [HereGoesTheSun](heregoesthesun/)
 - [HGOEXP](hgoexp/)

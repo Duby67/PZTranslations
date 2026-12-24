@@ -33,8 +33,6 @@
 
 ### Персонаж, навыки и здоровье
 
-- FWO Fitness Workout Overhaul
-- FWO Working Bench Press & Treadmill
 - Immersive Suicide
 - More Traits Definitive
 - N&C's Narcotics
