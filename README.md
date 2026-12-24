@@ -32,7 +32,6 @@
 
 ### Персонаж, навыки и здоровье
 
-- Traits As Skills
 - Traits As Skills - More Traits
 
 ### Интерфейс, карта и связь
