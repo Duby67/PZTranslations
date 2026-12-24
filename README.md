@@ -16,8 +16,6 @@
 
 ### Оружие и боеприпасы
 
-- Ammo Maker
-- Ammo Maker - Русификация
 - Guns of Marz
 - Gunworks Heavy Ordnance
 - Gunworks-gang
