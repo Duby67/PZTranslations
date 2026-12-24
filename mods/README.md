@@ -91,7 +91,6 @@ mods/<slug>/
 - [BetterWalkieTalkies](betterwalkietalkies/)
 - [BobrMinigun](bobrminigun/)
 - [BuildingCraft](buildingcraft/)
-- [CHStatusHUD](chstatushud/)
 - [CleanHotBar](cleanhotbar/)
 - [CleanUI](cleanui/)
 - [damnlib](damnlib/)
