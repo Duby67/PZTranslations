@@ -104,7 +104,6 @@ mods/<slug>/
 - [FunctionalGutters](functionalgutters/)
 - [FWOBenchPressTreadmill / FWOFitnessWorkoutOverhaul](fwobenchpresstreadmill/)
 - [GanydeBielovzki's Frockin Wiseguys](ganydebielovzki-s-frockin-wiseguys/)
-- [GunsOfMarz](gunsofmarz/)
 - [HeavyOrdnance](heavyordnance/)
 - [HereGoesTheSun](heregoesthesun/)
 - [hf_point_blank](hf-point-blank/)
