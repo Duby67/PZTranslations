@@ -128,7 +128,6 @@ mods/<slug>/
 - [ShotgunTrajectory](shotguntrajectory/)
 - [SkillRecoveryJournal](skillrecoveryjournal/)
 - [SmokingSoundsOverhaul](smokingsoundsoverhaul/)
-- [SPNCC / SPNCCDetails](spncc/)
 - [SpnHair](spnhair/)
 - [stanks_suicide](stanks-suicide/)
 - [StarlitLibrary](starlitlibrary/)
