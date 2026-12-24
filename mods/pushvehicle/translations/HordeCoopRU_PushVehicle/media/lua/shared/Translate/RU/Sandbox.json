@@ -1,0 +1,11 @@
+{
+  "Sandbox_PushVehicle": "Толкнуть машину",
+  "Sandbox_PushVehicle_AllowSidePushing": "Разрешить толкать сбоку",
+  "Sandbox_PushVehicle_AllowSidePushing_tooltip": "Толкая машину сбоку ближе к передней или задней части, можно её развернуть. Если отключить, толкать можно только спереди и сзади.",
+  "Sandbox_PushVehicle_MaximumPushableWeight": "Максимальная масса машины (кг)",
+  "Sandbox_PushVehicle_MaximumPushableWeight_tooltip": "Машины тяжелее указанного предела сдвинуть нельзя. Значение 0 снимает ограничение.",
+  "Sandbox_PushVehicle_PushCooldownSeconds": "Пауза между толчками (с)",
+  "Sandbox_PushVehicle_PushCooldownSeconds_tooltip": "Минимальное время в секундах между успешными толчками одного игрока. При 0 паузы нет.",
+  "Sandbox_PushVehicle_StaminaCostMultiplier": "Множитель расхода выносливости",
+  "Sandbox_PushVehicle_StaminaCostMultiplier_tooltip": "Определяет расход выносливости при каждом успешном толчке. При 1,0 расход обычный, при 0 выносливость не тратится."
+}

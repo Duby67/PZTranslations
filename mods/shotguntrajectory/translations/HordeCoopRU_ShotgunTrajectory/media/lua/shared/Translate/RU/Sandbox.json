@@ -1,0 +1,22 @@
+{
+  "Sandbox_AimAt_Z_AxisLimit": "Ограничение прицеливания по вертикали (вверх и вниз)",
+  "Sandbox_CloseAimPunish": "Штраф к прицеливанию вблизи",
+  "Sandbox_CloseDistancePunish": "Штраф за малую дистанцию",
+  "Sandbox_CriticalDamageMultiplier": "Множитель критического урона",
+  "Sandbox_DisableAimOutline": "Отключить контур цели",
+  "Sandbox_DisableAimOutline_tooltip": "Красный круг в центре прицела помогает определить, удалось ли прицелиться.",
+  "Sandbox_DisableRagdollPhysics": "Отключить физику падения тел",
+  "Sandbox_DisableVanillaTrajectory": "Отключить стандартную баллистику",
+  "Sandbox_DisableVanillaTrajectory_tooltip": "Если отключить стандартную баллистику, выстрелами больше нельзя будет разбивать окна и ломать двери.",
+  "Sandbox_DividerMODFirearms": "__________________ Оружие из модов ___________________",
+  "Sandbox_GainAimingExperience": "Получать опыт прицеливания",
+  "Sandbox_ShotgunBallisticAngle": "Угол разлёта дроби",
+  "Sandbox_ShotgunMaxHitModifier": "Поправка к числу поражаемых целей",
+  "Sandbox_ShotgunMaxHitModifier_tooltip": "Изменяет максимальное число целей, которые можно поразить одним выстрелом из дробовика. Поправка может быть отрицательной. Если результат меньше нуля, он заменяется на 1.",
+  "Sandbox_ShotgunTrajectory": "Траектория дроби",
+  "Sandbox_UnLimitModNum": "Не ограничивать число целей для оружия из модов",
+  "Sandbox_UnLimitModRange": "Не ограничивать дальность стрельбы из оружия модов",
+  "Sandbox_UnaffectedVehicleSpeed": "Скорость автомобиля без штрафа к прицеливанию",
+  "Sandbox_UnaffectedVehicleSpeed_tooltip": "При превышении этой скорости прицеливаться становится сложнее.",
+  "Sandbox_WindowFiringAngle": "Допустимый угол стрельбы из окна автомобиля"
+}

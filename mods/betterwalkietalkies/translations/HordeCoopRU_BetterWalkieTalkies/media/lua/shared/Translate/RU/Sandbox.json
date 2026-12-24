@@ -1,0 +1,5 @@
+{
+  "Sandbox_BetterWalkieTalkies": "Улучшенные рации",
+  "Sandbox_BetterWalkieTalkies_BatteryDrain": "Разряжать батарейки в рациях, которые не находятся в руках",
+  "Sandbox_BetterWalkieTalkies_BatteryDrain_tooltip": "Включённые рации расходуют заряд, даже если лежат в инвентаре. Отключите, чтобы вернуть стандартное поведение батареек."
+}

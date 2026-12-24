@@ -1,0 +1,11 @@
+{
+  "Sandbox_NeatLockpicking_CrowbarExhaustionMultiplier": "Расход выносливости при работе ломом",
+  "Sandbox_NeatLockpicking_CrowbarExhaustionMultiplier_tooltip": "Множитель расхода выносливости за каждый взмах ломом. По умолчанию 0,5 — вдвое меньше прежнего расхода. Значение 1,0 возвращает прежний расход.",
+  "Sandbox_NeatLockpicking_PinCount": "Количество штифтов",
+  "Sandbox_NeatLockpicking_PinResistanceEnabled": "Сопротивление штифтов",
+  "Sandbox_NeatLockpicking_PinResistanceEnabled_tooltip": "Примерно на половине высоты штифты начинают заедать. Сильнее всего сопротивляется первый штифт в последовательности. По умолчанию отключено.",
+  "Sandbox_NeatLockpicking_RandomPinCountMax": "Макс. случайное количество штифтов",
+  "Sandbox_NeatLockpicking_RandomPinCountMin": "Мин. случайное количество штифтов",
+  "Sandbox_NeatLockpicking_ReinforcedDoorPinCount": "Количество штифтов у усиленной двери",
+  "Sandbox_NeatLockpicking_ResetPinsOnBreak": "Сбрасывать штифты при поломке"
+}

@@ -1,0 +1,7 @@
+{
+  "UI_optionscreen_binding_ProximityInventory": "Предметы поблизости",
+  "UI_optionscreen_binding_ProximityInventory_ToggleForceSelected": "Переключить закрепление выбора",
+  "UI_optionscreen_binding_ProximityInventory_isEnabled": "Показывать предметы поблизости",
+  "UI_optionscreen_binding_ProximityInventory_isHighlightEnableOption": "Подсвечивать контейнеры, из которых собран список предметов поблизости",
+  "UI_optionscreen_binding_ProximityInventory_toggleEnabled": "Переключить показ предметов поблизости"
+}

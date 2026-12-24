@@ -1,0 +1,7 @@
+{
+  "UI_HordeCoopRU_UnseasonalWeather_IShouldCheckTheWeatherRadio": "Стоит послушать метеосводку по радио.",
+  "UI_HordeCoopRU_UnseasonalWeather_RadioTransmissionReceived": "Получено радиосообщение.",
+  "UI_HordeCoopRU_UnseasonalWeather_AtmosphericUpdateIncomingStayTuned": "Скоро новая сводка погоды. Оставайтесь на связи.",
+  "UI_HordeCoopRU_UnseasonalWeather_WeatherBulletinInProgress": "Передаём прогноз погоды.",
+  "UI_HordeCoopRU_UnseasonalWeather_WxScannerUpdate": "Обновление данных метеосканера."
+}

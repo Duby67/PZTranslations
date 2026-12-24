@@ -1,0 +1,7 @@
+{
+  "IGUI_CleanHotBar_AmmoCount": "Количество патронов",
+  "IGUI_CleanHotBar_AmmoText_Scale": "Размер цифр счётчика патронов",
+  "IGUI_CleanHotBar_DurabilityAlert": "Предупреждать об износе оружия",
+  "IGUI_CleanHotBar_EnableInterface": "Включить панель Clean Hot Bar (требуется перезапуск игры)",
+  "IGUI_CleanHotBar_ModOptions_Title": "Clean Hot Bar — Панель быстрого доступа"
+}

@@ -1,0 +1,19 @@
+{
+  "Sandbox_FWOWorkingTreadmill": "FWO — Беговая дорожка и жим лёжа",
+  "Sandbox_FWOWorkingTreadmill_BenchTreadKeepBagsOn": "Не снимать сумки",
+  "Sandbox_FWOWorkingTreadmill_BenchTreadKeepBagsOn_tooltip": "Во время тренировки рюкзаки и сумки остаются на персонаже.",
+  "Sandbox_FWOWorkingTreadmill_BenchpressDropBags": "Жим лёжа — класть сумки на пол",
+  "Sandbox_FWOWorkingTreadmill_BenchpressDropBags_tooltip": "Сумки, снятые перед жимом лёжа, остаются на полу.",
+  "Sandbox_FWOWorkingTreadmill_FitnessXPMultiply": "Множитель опыта физподготовки на беговой дорожке",
+  "Sandbox_FWOWorkingTreadmill_FitnessXPMultiply_tooltip": "Множитель опыта физподготовки за занятия на беговой дорожке. 1.0 — обычное значение. Для персонажей, которые уже тренировались в этом сеансе, потребуется перезапустить игру или сервер.",
+  "Sandbox_FWOWorkingTreadmill_HeatMultiplier": "Множитель выделения тепла",
+  "Sandbox_FWOWorkingTreadmill_HeatMultiplier_tooltip": "Сколько тепла выделяет тело во время тренировки. 0 — не нагревается, 1 — как обычно, 2 — вдвое больше.",
+  "Sandbox_FWOWorkingTreadmill_SprintingXPMultiply": "Множитель опыта бега",
+  "Sandbox_FWOWorkingTreadmill_SprintingXPMultiply_tooltip": "Изменяет количество опыта бега за занятия на беговой дорожке.",
+  "Sandbox_FWOWorkingTreadmill_StrengthXPMultiply": "Множитель опыта силы",
+  "Sandbox_FWOWorkingTreadmill_StrengthXPMultiply_tooltip": "Изменяет количество опыта силы за занятия на беговой дорожке и жим лёжа.",
+  "Sandbox_FWOWorkingTreadmill_ThirstMultiplier": "Множитель жажды",
+  "Sandbox_FWOWorkingTreadmill_ThirstMultiplier_tooltip": "Как быстро нарастает жажда во время тренировки. 0 — не нарастает, 1 — как обычно, 2 — вдвое быстрее.",
+  "Sandbox_FWOWorkingTreadmill_TreadmillDropBags": "Беговая дорожка — класть сумки на пол",
+  "Sandbox_FWOWorkingTreadmill_TreadmillDropBags_tooltip": "Сумки, снятые перед занятием на беговой дорожке, остаются на полу."
+}

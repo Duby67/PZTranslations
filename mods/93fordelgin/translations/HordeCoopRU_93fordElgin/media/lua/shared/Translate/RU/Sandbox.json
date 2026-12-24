@@ -1,0 +1,14 @@
+{
+  "Sandbox_DAMN_AllowSuckyMcSuckfaceSpawns": "Разрешить появление Ford CF-8000 Elgin 1993 года в заданных местах",
+  "Sandbox_StreetSweeper": "KI5 — Подметальная машина Ford CF-8000 Elgin 1993 года",
+  "Sandbox_StreetSweeper_AllowAshes": "Сметать пепел",
+  "Sandbox_StreetSweeper_AllowBlood": "Вытереть кровь",
+  "Sandbox_StreetSweeper_AllowCorpses": "Убирать трупы",
+  "Sandbox_StreetSweeper_AllowGrime": "Удалять грязь",
+  "Sandbox_StreetSweeper_AllowItems": "Подбирать предметы",
+  "Sandbox_StreetSweeper_AllowTiles": "Удалять объекты из разрешённого списка",
+  "Sandbox_StreetSweeper_AllowUserAutoDelete": "Разрешить обычным игрокам автоудаление",
+  "Sandbox_StreetSweeper_AllowUserAutoDelete_tooltip": "Внимание! Предметы и трупы исчезнут навсегда. Этой возможностью легко злоупотребить во вред другим игрокам, поэтому по умолчанию она отключена.",
+  "Sandbox_StreetSweeper_SpriteWhitelist": "Список удаляемых спрайтов (a;b;c)",
+  "Sandbox_StreetSweeper_SpriteWhitelist_tooltip": "Укажите точные имена спрайтов или начальные части названий наборов тайлов. Разделяйте записи точкой с запятой."
+}

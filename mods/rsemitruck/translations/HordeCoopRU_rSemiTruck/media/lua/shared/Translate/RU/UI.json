@@ -1,0 +1,20 @@
+{
+  "UI_rLib_VehicleOverlayEditor": "Редактор схемы машины",
+  "UI_rLib_VehicleOverlayEditor_ErrorTextureNameEmpty": "ОШИБКА! Имя файла текстуры не может быть пустым",
+  "UI_rLib_VehicleOverlayEditor_ErrorTextureNameInvalid": "ОШИБКА! Текстура отсутствует или не загружается\\n\\n%1",
+  "UI_rLib_VehicleOverlayEditor_Generate": "Скопировать в буфер обмена",
+  "UI_rLib_VehicleOverlayEditor_PartSpotAdd": "Добавить активную область",
+  "UI_rLib_VehicleOverlayEditor_PartSpotDel": "Удалить",
+  "UI_rLib_VehicleOverlayEditor_PartTextureAdd": "Добавить конфигурацию текстуры",
+  "UI_rLib_VehicleOverlayEditor_PartTextureDel": "Удалить",
+  "UI_rLib_VehicleOverlayEditor_VehicleAdd": "Добавить конфигурацию машины",
+  "UI_rLib_VehicleOverlayEditor_VehicleDel": "Удалить",
+  "UI_rLib_VehicleOverlayEditor_VehiclePrefixNew": "Введите префикс текстур машины\\n\\nИмя файла базовой текстуры:\\nmedia/ui/vehicles/mechanic overlay/[PREFIX]base.png\\n",
+  "UI_rLib_VehicleOverlayEditor_WarningPrefixInUse": "ВНИМАНИЕ! Префикс текстур «%1» уже используется\\n\\n%2",
+  "UI_rLib_VehicleOverlayEditor_custom": "пользовательская",
+  "UI_rLib_VehicleOverlayEditor_default": "стандартная",
+  "UI_HordeCoopRU_rSemiTruck_KeinPlatz": "(нет места)",
+  "UI_HordeCoopRU_rSemiTruck_YouAreNotAllowedToTowThisClaimedTrailer": "У вас нет права буксировать этот закреплённый за игроком прицеп.",
+  "UI_HordeCoopRU_rSemiTruck_YouAreNotAllowedToLoadThisClaimedVehicle": "У вас нет права погрузить эту закреплённую за игроком машину.",
+  "UI_HordeCoopRU_rSemiTruck_DrainCistern": "Слить из цистерны"
+}

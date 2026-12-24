@@ -1,0 +1,10 @@
+{
+  "ContextMenu_BuildingCraft": "Строительство",
+  "ContextMenu_BulbConversion": "Преобразовать",
+  "ContextMenu_ConversionAll": "Преобразовать всё",
+  "ContextMenu_ConversionHalf": "Преобразовать половину",
+  "ContextMenu_ConversionOne": "Преобразовать одну штуку",
+  "ContextMenu_ConversionTo": "Преобразовать в",
+  "ContextMenu_DeleteRamp": "Удалить пандус",
+  "ContextMenu_DeleteStreetCurb": "Удалить бордюр"
+}

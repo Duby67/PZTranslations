@@ -1,0 +1,16 @@
+{
+  "IGUI_CraftingCategories_Baking": "Выпечка",
+  "IGUI_VFX_CakeLitCandle": "%1 (с зажжённой свечой)",
+  "IGUI_VFX_CakeLitCandles": "%1 (с зажжёнными свечами)",
+  "IGUI_VFX_CheeseName_Blue_Aged": "Головка домашнего сыра с голубой плесенью (выдержанного)",
+  "IGUI_VFX_CheeseName_Brie_Aged": "Домашний бри (выдержанный)",
+  "IGUI_VFX_CheeseName_Camembert_Aged": "Домашний камамбер (выдержанный)",
+  "IGUI_VFX_CheeseName_Cheddar_ExtraSharp": "Головка домашнего чеддера (очень острый вкус)",
+  "IGUI_VFX_CheeseName_Cheddar_Medium": "Головка домашнего чеддера (средняя выдержка)",
+  "IGUI_VFX_CheeseName_Cheddar_Mild": "Головка домашнего чеддера (мягкий вкус)",
+  "IGUI_VFX_CheeseName_Cheddar_Sharp": "Головка домашнего чеддера (острый вкус)",
+  "IGUI_VFX_CheeseName_Feta_Firm": "Домашняя фета (плотная)",
+  "IGUI_VFX_CheeseName_Feta_Soft": "Домашняя фета (мягкая)",
+  "IGUI_VFX_CheeseName_Parmesan_Aged": "Головка домашнего пармезана (выдержанного)",
+  "IGUI_VFX_CheeseName_Swiss_Aged": "Головка домашнего швейцарского сыра (выдержанного)"
+}

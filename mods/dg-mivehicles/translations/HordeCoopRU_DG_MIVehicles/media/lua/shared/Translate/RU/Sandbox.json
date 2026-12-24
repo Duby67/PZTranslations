@@ -1,0 +1,19 @@
+{
+  "Sandbox_MoreImmersiveVehicles": "Состояние припаркованных машин и машин на дороге",
+  "Sandbox_ParkOpenedDoorChance": "Вероятность открытой двери на парковке",
+  "Sandbox_ParkOpenedDoorChance_tooltip": "Как часто у машины, появившейся на парковке, будет открыта дверь.",
+  "Sandbox_ParkOpenedEngineDoorChance": "Вероятность открытого капота на парковке",
+  "Sandbox_ParkOpenedEngineDoorChance_tooltip": "Как часто у машины, появившейся на парковке, будет открыт капот.",
+  "Sandbox_ParkOpenedTrunkDoorChance": "Вероятность открытого багажника на парковке",
+  "Sandbox_ParkOpenedTrunkDoorChance_tooltip": "Как часто у машины, появившейся на парковке, будет открыт багажник.",
+  "Sandbox_ParkOpenedWindowChance": "Вероятность открытого окна на парковке",
+  "Sandbox_ParkOpenedWindowChance_tooltip": "Как часто у машины, появившейся на парковке, будет открыто окно.",
+  "Sandbox_RoadOpenedDoorChance": "Вероятность открытой двери на дороге",
+  "Sandbox_RoadOpenedDoorChance_tooltip": "Как часто у машины, появившейся на дороге или в пробке, будет открыта дверь.",
+  "Sandbox_RoadOpenedEngineDoorChance": "Вероятность открытого капота на дороге",
+  "Sandbox_RoadOpenedEngineDoorChance_tooltip": "Как часто у машины, появившейся на дороге или в пробке, будет открыт капот.",
+  "Sandbox_RoadOpenedTrunkDoorChance": "Вероятность открытого багажника на дороге",
+  "Sandbox_RoadOpenedTrunkDoorChance_tooltip": "Как часто у машины, появившейся на дороге или в пробке, будет открыт багажник.",
+  "Sandbox_RoadOpenedWindowChance": "Вероятность открытого окна на дороге",
+  "Sandbox_RoadOpenedWindowChance_tooltip": "Как часто у машины, появившейся на дороге или в пробке, будет открыто окно."
+}

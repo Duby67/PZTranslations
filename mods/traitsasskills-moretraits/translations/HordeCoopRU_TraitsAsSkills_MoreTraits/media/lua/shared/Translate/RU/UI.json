@@ -1,0 +1,19 @@
+{
+  "UI_TAS_Action_killAxe": "Убивать зомби топорами",
+  "UI_TAS_Action_killBlunt": "Убивать зомби дробящим оружием",
+  "UI_TAS_Action_killFirearm": "Убивать зомби из огнестрельного оружия",
+  "UI_TAS_Action_killLongBlade": "Убивать зомби длинными клинками",
+  "UI_TAS_Action_killSmallBlade": "Убивать зомби короткими клинками",
+  "UI_TAS_Action_killSmallBlunt": "Убивать зомби коротким дробящим оружием",
+  "UI_TAS_Action_killStomp": "Топтать зомби",
+  "UI_TAS_Action_notsad": "Быть в хорошем настроении (без грусти)",
+  "UI_TAS_Action_sad": "Испытывать грусть (уровень 3 и выше)",
+  "UI_TAS_Action_wounded": "Быть раненым",
+  "UI_TAS_Spectrum_BladeMastery": "Владение клинками",
+  "UI_TAS_Spectrum_BluntMastery": "Владение дробящим оружием",
+  "UI_TAS_Spectrum_MentalHealth": "Психическое здоровье",
+  "UI_TAS_Spectrum_Nimble": "Проворность",
+  "UI_TAS_Spectrum_RangedMastery": "Владение стрелковым оружием",
+  "UI_TAS_Spectrum_Spear": "Копьё",
+  "UI_TAS_Spectrum_Survivalism": "Выживание"
+}

@@ -1,0 +1,14 @@
+{
+  "Sandbox_SkillRecoveryJournalCraftRecipeNeedLearn": "Требуется изучить рецепт дневника",
+  "Sandbox_SkillRecoveryJournalCraftRecipeNeedLearn_tooltip": "Если включено, для изготовления дневника нужно изучить рецепт.\\n\\nСейчас изучить его невозможно, поэтому создать дневник не получится.",
+  "Sandbox_SkillRecoveryJournalIlliterateSpeedMultiplier": "Множитель скорости чтения для неграмотных",
+  "Sandbox_SkillRecoveryJournalIlliterateSpeedMultiplier_tooltip": "Установите 0, чтобы неграмотные персонажи не могли читать.",
+  "Sandbox_SkillRecoveryJournalKillsTrack_tooltip": "Какой процент убийств зомби и выживших восстановить.<br>При значении -1 используется общий процент восстановления навыков.",
+  "Sandbox_SkillRecoveryJournalRecoverPassiveSkills": "Процент восстановления пассивных навыков",
+  "Sandbox_SkillRecoveryJournalRecoverPassiveSkills_tooltip": "Какую долю пассивных навыков (физподготовки и силы) восстановить.<br>При значении -1 используется общий процент восстановления навыков.",
+  "Sandbox_SkillRecoveryJournal_SecFeat_Values_option1": "Проверять имя пользователя и SteamID",
+  "Sandbox_SkillRecoveryJournal_SecFeat_Values_option2": "Проверять только SteamID",
+  "Sandbox_SkillRecoveryJournal_SecFeat_Values_option3": "Не проверять владельца",
+  "Sandbox_SkillRecoveryJournal_SecurityFeatures": "Защита учётной записи",
+  "Sandbox_SkillRecoveryJournal_SecurityFeatures_tooltip": "Определяет, проверяет ли дневник имя пользователя, SteamID, оба параметра или ни одного. Если полностью отключить проверку, игроки смогут обмениваться дневниками."
+}
