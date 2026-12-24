@@ -16,7 +16,6 @@
 
 ### Оружие и боеприпасы
 
-- Guns of Marz
 - Gunworks Heavy Ordnance
 - Gunworks-gang
 - Legendary Naginata
