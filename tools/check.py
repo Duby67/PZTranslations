@@ -28,7 +28,10 @@ def reject_constant(value):
 
 def check_translations(root):
     errors = []
-    for path in sorted((root / "mods").rglob("*.json")):
+    paths = (
+        path for folder in ("mods", "contributions") for path in (root / folder).rglob("*.json")
+    )
+    for path in sorted(paths):
         try:
             json.loads(
                 path.read_text(encoding="utf-8"),

@@ -18,7 +18,6 @@
 
 - Gunworks Heavy Ordnance
 - Gunworks-gang
-- Point Blank
 - ShotgunTrajectory
 - XM-556 Hurricane
 
@@ -181,3 +180,11 @@
 - Volkswagen Type 2 Van (1963)
 - Volvo 200 Series (1989)
 - W900 Semi-Truck
+
+## Помощь с переводом
+
+Улучшения русской локализации для интеграции в оригинальные моды. Отдельно не сопровождаются и не публикуются.
+
+- [Point Blank](contributions/point-blank/Sandbox.json)
+
+[Каталог переводов для авторов](contributions/README.md).
