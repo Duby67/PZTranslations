@@ -127,7 +127,6 @@ mods/<slug>/
 - [ShotgunTrajectory](shotguntrajectory/)
 - [SkillRecoveryJournal](skillrecoveryjournal/)
 - [SmokingSoundsOverhaul](smokingsoundsoverhaul/)
-- [stanks_suicide](stanks-suicide/)
 - [StarlitLibrary](starlitlibrary/)
 - [SWMG](swmg/)
 - [TMMMB42.13+](tmmmb42-13/)
