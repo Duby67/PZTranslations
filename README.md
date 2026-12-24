@@ -27,9 +27,8 @@
 
 - ✅ Handlebar's Preppers
 - ✅ Tomb's Player Body - [Customisation]
-- Tomb's Wardrobe - Alternative
 - Vanilla Clothing Expansion
-- zRe Apo Modern Armor
+- ✅ zRe Apo Modern Armor
 
 ### Персонаж, навыки и здоровье
 
