@@ -1,10 +1,12 @@
-# True Music Radio 42
+# True Music Radio
 
-[Перевод Malevi4](https://steamcommunity.com/sharedfiles/filedetails/?id=3482401658) покрывает 67 ключей оригинала. Восемь дополнительных строк заданы в Lua [True Music Radio 42](https://steamcommunity.com/sharedfiles/filedetails/?id=3631572046). Автору оригинала нужно вынести их в `getText` для локализации.
+[Original mod on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3631572046) · Project Zomboid Build 42.23.0
 
-Оповещения используются в `TMRadioChannel1.lua`–`TMRadioChannel5.lua` и `TMRadioMTV.lua`, статус воспроизведения в `TMRadio.lua`, подсказки терминала в `UseTerminalMenu.lua`. Команды администраторов исключены.
+[Malevi4's Russian translation](https://steamcommunity.com/sharedfiles/filedetails/?id=3482401658) covers 67 existing keys. The following eight messages in [True Music Radio 42](https://steamcommunity.com/sharedfiles/filedetails/?id=3631572046) are hardcoded. To make them translatable, move them into translation dictionaries and use `getText()`.
 
-| Оригинал | Перевод |
+Emergency broadcasts: `TMRadioChannel1.lua`–`TMRadioChannel5.lua` and `TMRadioMTV.lua`. Playback status: `TMRadio.lua`. Terminal tooltips: `UseTerminalMenu.lua`. Admin commands are excluded.
+
+| English | Russian |
 | --- | --- |
 | `*** EAS Warning! ***` | `*** Экстренное оповещение! ***` |
 | `*** Infected population detected in the local area. ***` | `*** В этом районе обнаружены заражённые. ***` |

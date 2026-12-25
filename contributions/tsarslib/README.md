@@ -1,8 +1,8 @@
 # Tsar's Common Library
 
-[Оригинал](https://steamcommunity.com/sharedfiles/filedetails/?id=3402491515) для Build 42.23.0. Внесите изменения в одноимённые файлы в `media/lua/shared/Translate/RU/`, сохранив остальные записи.
+[Original mod on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3402491515) · Project Zomboid Build 42.23.0
 
-- В `IG_UI.json` добавьте `IGUI_VehiclePartATAProtectionSideRoof` и `IGUI_NoAvailableParts`. Последняя строка появляется в меню тюнинга, когда подходящих деталей нет.
-- Обновите восемь названий транспорта в `IG_UI.json` и название яхты в `ItemName.json`. Написание вымышленных марок сохранено.
+Merge the entries into matching files under `media/lua/shared/Translate/RU/`.
 
-В игре нужно проверить список транспорта, название верхней защиты и меню тюнинга без доступных деталей.
+- Add `IGUI_VehiclePartATAProtectionSideRoof` and `IGUI_NoAvailableParts` in [IG_UI.json](IG_UI.json). The latter is shown in the tuning menu when no parts are available.
+- Update eight vehicle names in `IG_UI.json` and the yacht name in [ItemName.json](ItemName.json). Fictional brand spelling is preserved.

@@ -1,5 +1,7 @@
 # Vanilla Foods Expanded
 
-Дополнение для [русского перевода Malevi4](https://steamcommunity.com/sharedfiles/filedetails/?id=3578140897) к [Vanilla Foods Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3577903007).
+[Original mod on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3577903007) · Project Zomboid Build 42.23.0
 
-Добавьте в одноимённые словари RU пять названий домашних соусов, название миски для смешивания и шесть рецептов измельчения перца чили. Сохраните остальные записи.
+Additions for [Malevi4's Russian translation](https://steamcommunity.com/sharedfiles/filedetails/?id=3578140897) of [Vanilla Foods Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3577903007).
+
+Merge the supplied entries into the matching RU dictionaries: five homemade sauce names, a mixing bowl name and six chili grinding recipes. Preserve the remaining entries.

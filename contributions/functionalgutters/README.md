@@ -1,5 +1,7 @@
 # Functional Gutters
 
-В [оригинале](https://steamcommunity.com/sharedfiles/filedetails/?id=3439305933) надпись `Optimal Drain Sections` задана прямо в `FG_UI_GutterInfoPanel.lua`. Для панели водостока предлагаем «Оптимальное число сливных секций».
+[Original mod on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3439305933) · Project Zomboid Build 42.23.0
 
-Чтобы надпись можно было перевести, автору нужно вынести её в `getText` и добавить ключ в английский словарь. После этого перевод можно добавить в [русский пакет Malevi4](https://steamcommunity.com/sharedfiles/filedetails/?id=3596130413).
+The label `Optimal Drain Sections` is hardcoded in `FG_UI_GutterInfoPanel.lua`. Suggested Russian translation: «Оптимальное число сливных секций».
+
+Move the label into the EN translation dictionary and use `getText()`. The Russian entry can then be added to [Malevi4's translation](https://steamcommunity.com/sharedfiles/filedetails/?id=3596130413).

@@ -1,7 +1,5 @@
-# SmokingSoundsOverhaul — Русский перевод B42
+# Smoking Sounds Overhaul — русский перевод
 
 [Оригинал в Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2857762294). Целевая версия игры — 42.23.0.
 
-## SmokingSoundsOverhaul
-
-ID перевода — `HordeCoopRU_SmokingSoundsOverhaul`. Версия — 0.2.3. Требуется проверка в игре.
+ID перевода — `HordeCoopRU_SmokingSoundsOverhaul`. Версия — 0.2.3.

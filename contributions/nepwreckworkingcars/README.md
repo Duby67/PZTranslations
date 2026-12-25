@@ -1,5 +1,7 @@
-# Dismantle Any Car
+# Nepenthe's Dismantle Any Car
 
-Замените три значения в одноимённых файлах [русского перевода Malevi4](https://steamcommunity.com/sharedfiles/filedetails/?id=3728309481), сохранив остальные записи.
+[Original mod on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3428369137) · Project Zomboid Build 42.23.0
 
-В [оригинале](https://steamcommunity.com/sharedfiles/filedetails/?id=3428369137) при отключённой настройке `NeedMask` персонажу не нужны ни маска, ни защитные очки. В меню разборки вместо маски появляется шуточный пункт «Защитный прищур».
+Replace only the three supplied values in the matching dictionaries of [Malevi4's Russian translation](https://steamcommunity.com/sharedfiles/filedetails/?id=3728309481).
+
+When `NeedMask` is disabled in the original mod, the player does not need a welding mask or goggles. The dismantling menu displays the humorous label «Защитный прищур» (safety squint) instead.

@@ -1,12 +1,14 @@
 # More Car Features + Spawn Zones Expansion
 
-Добавьте строку из [ContextMenu.json](ContextMenu.json) в одноимённый русский словарь [перевода Malevi4](https://steamcommunity.com/sharedfiles/filedetails/?id=3570260033). Сообщение появляется при разряженном или отсутствующем аккумуляторе.
+[Original mod on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3520758551) · Project Zomboid Build 42.23.0
 
-## Настройки управления
+Merge [ContextMenu.json](ContextMenu.json) into the corresponding RU dictionary of [Malevi4's translation](https://steamcommunity.com/sharedfiles/filedetails/?id=3570260033). The message is shown when a vehicle battery is missing or discharged.
 
-В [оригинале](https://steamcommunity.com/sharedfiles/filedetails/?id=3520758551) подписи заданы в `ISClimbVehicle_Options.lua`. Для локализации автору нужно вынести их в `getText`. Подсказка о спуске на землю используется дважды.
+## Key bindings
 
-| Английский текст | Русский перевод |
+The labels in `ISClimbVehicle_Options.lua` are hardcoded. Use `getText()` to make them translatable. The tooltip for climbing down to the ground is used twice.
+
+| English | Russian |
 | --- | --- |
 | Climbable Vehicles - Cars: | Подъём на машину: |
 | Climb Up | Забраться на крышу |

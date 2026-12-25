@@ -1,12 +1,14 @@
 # CH Status HUD
 
-Для версии B42.23.0 поместите `Sandbox.json` и `UI.json` в `42/media/lua/shared/Translate/RU/` оригинального мода. Они содержат 71 строку настроек песочницы и 3 строки меню назначения клавиш.
+[Original mod on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3776182375) · Project Zomboid Build 42.23.0
 
-## Цвета панели
+Place [Sandbox.json](Sandbox.json) and [UI.json](UI.json) in `42/media/lua/shared/Translate/RU/`. They cover sandbox options and key bindings.
 
-В секции `RU` файла `CHStatusHUD_UI_Text.lua` замените только значения шести ключей. Сохраните формат кодирования строк оригинального файла. Названия цветов считываются при загрузке интерфейса.
+## HUD colors
 
-| Ключ | Русское название |
+In the `RU` section of `CHStatusHUD_UI_Text.lua`, replace only the values of these six keys. Preserve the original file's string encoding.
+
+| Key | Russian |
 | --- | --- |
 | `ColorAmber` | Янтарный |
 | `ColorCyan` | Голубой |
