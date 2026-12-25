@@ -1,4 +1,5 @@
 {
+  "IGUI_NoAvailableParts": "Нет доступных деталей",
   "IGUI_VehicleNameAMC_bmw_classic": "BWM R80/7 (классический)",
   "IGUI_VehicleNameAMC_bmw_custom": "BWM R80/7 (тюнинг)",
   "IGUI_VehicleNameATAArmyBus": "Армейский автобус Bear Bus",
@@ -7,6 +8,5 @@
   "IGUI_VehicleNameATASchoolBus": "Школьный автобус Bear Bus",
   "IGUI_VehicleNameTrailerAHauler": "Автовоз Autotsar",
   "IGUI_VehicleNameTrailerTSMega": "Большой прицеп Autotsar",
-  "IGUI_VehiclePartATAProtectionSideRoof": "Верхняя защита",
-  "IGUI_NoAvailableParts": "Нет доступных деталей"
+  "IGUI_VehiclePartATAProtectionSideRoof": "Верхняя защита"
 }

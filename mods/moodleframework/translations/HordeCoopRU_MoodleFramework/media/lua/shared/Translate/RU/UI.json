@@ -1,7 +1,7 @@
 {
-  "UI_options_MFColor_BGColor": "Вычислять цвета",
-  "UI_options_MFColor_BGColor_tooltip": "Требуется для изменения стандартных цветов. <LINE> Отключите для совместимости с некоторыми модами. <LINE> По умолчанию включено.",
-  "UI_options_MFColor_Title": "Индикаторы состояний из модов",
+  "UI_options_MFColor_BGColor": "Рассчитывать цвета фона",
+  "UI_options_MFColor_BGColor_tooltip": "Позволяет менять стандартные цвета. <LINE> Если возникают конфликты с другими модами, отключите эту настройку. <LINE> По умолчанию включено.",
+  "UI_options_MFColor_Title": "Индикаторы состояния — Moodle Framework",
   "UI_options_MFColor_background": "Показывать фон",
   "UI_options_MFColor_background_tooltip": "Влияет только на индикаторы состояний из модов. <LINE> По умолчанию включено.",
   "UI_options_MFColor_border": "Показывать рамки",

@@ -44,7 +44,6 @@
 ### Строительство, быт и хранение
 
 - BuildingCraft
-- Containers!
 - Elevators
 - Functional Gutters
 - HGO-Expansion-Exp
@@ -89,17 +88,12 @@
 
 ### Библиотеки и инструменты
 
-- Military Tool Kit
 - Moodle Framework
 - Starlit Library
-- that DAMN Library
-- Tsar's Common Library
 
-### Автомобили, мотоциклы и спецтехника
+### Автомобили и мотоциклы
 
 - Autotsar Motorclub
-- U.S. M4A1 Sherman Drive and Shoot by Papa_Chad
-- U.S. M998 Humvee by Papa_Chad
 - W900 Semi-Truck
 
 ## Помощь с переводом
