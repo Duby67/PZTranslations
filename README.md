@@ -52,8 +52,6 @@
 ### Мир, погода и зомби
 
 - Dynamic Horde Events
-- Here Goes the Sun
-- Lethal Stealth
 - PhunSprinters 2
 - Unseasonal Weather
 
