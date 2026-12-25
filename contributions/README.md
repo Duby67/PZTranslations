@@ -6,6 +6,8 @@
 
 | Мод | Файл | Статус |
 | --- | --- | --- |
+| [Here Goes the Sun](https://steamcommunity.com/sharedfiles/filedetails/?id=3618557184) | [Sandbox.json, 10 строк](heregoesthesun/Sandbox.json) (B42.23.0) | Ожидает проверки в игре |
+| [Lethal Stealth](https://steamcommunity.com/sharedfiles/filedetails/?id=3531611692) | [UI.json, 17 строк](ret-lethalstealth/UI.json) (B42.23.0) | Ожидает проверки в игре |
 | [Functional Gutters](https://steamcommunity.com/sharedfiles/filedetails/?id=3439305933) | [Надпись на панели водостока](functionalgutters/) (B42.23.0) | Ожидает проверки в игре |
 | [More Damaged Objects](https://steamcommunity.com/sharedfiles/filedetails/?id=3413150945) | [Действие для упавшего садового гнома](moredamagedobjects/ContextMenu.json) (B42.23.0) | Ожидает проверки в игре |
 | [Neat Lockpicking](https://steamcommunity.com/sharedfiles/filedetails/?id=3783535220) | [16 строк интерфейса и настроек](neatlockpicking/) (B42.23.0) | Ожидает проверки в игре |

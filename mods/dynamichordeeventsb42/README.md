@@ -4,6 +4,6 @@
 
 ## DynamicHordeEventsB42
 
-ID перевода — `HordeCoopRU_DynamicHordeEventsB42`. Версия — 0.2.2. Статус при переносе — К тестированию. Осталось ключей — 0, на проверку — 0.
+ID перевода — `HordeCoopRU_DynamicHordeEventsB42`. Версия — 0.2.3.
 
 [Локальная сборка Lua](../../docs/LUA.md) — `uv run --locked python tools/build_lua.py dynamichordeeventsb42`. Требуется проверка в игре.
