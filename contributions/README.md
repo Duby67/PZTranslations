@@ -6,6 +6,10 @@
 
 | Мод | Файл | Статус |
 | --- | --- | --- |
+| [More Car Features + Spawn Zones Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3520758551) | [1 ключ и 13 строк для Lua](waymorecars/) (B42.23.0) | Ожидает проверки в игре |
+| [Nepenthe's Dismantle Any Car](https://steamcommunity.com/sharedfiles/filedetails/?id=3428369137) | [3 строки о сварочной маске](nepwreckworkingcars/) (B42.23.0) | Ожидает проверки в игре |
+| [Vanilla Vehicles Replacer (KI5)](https://steamcommunity.com/sharedfiles/filedetails/?id=3423424077) | [Sandbox.json, 9 строк](vvr/Sandbox.json) (B42.23.0) | Ожидает проверки в игре |
+| [Vehicle Military Zones](https://steamcommunity.com/sharedfiles/filedetails/?id=3436499337) | [Sandbox.json, 19 строк](vmznew/Sandbox.json) (B42.23.0) | Ожидает проверки в игре |
 | [Repairable Windows](https://github.com/demiurgeQuantified/RepairableWindows) | [Sandbox.json, 6 строк](repairablewindows/Sandbox.json) (B42.23.0) | Ожидает проверки в игре |
 | [Vehicle Repair / Salvage Overhaul](https://github.com/ThisIsSP4RTAN/PZ-VehicleRepairOverhaul) | [Два модуля, 90 строк](vehiclerepairoverhaul/) (B42.23.0) | Ожидает проверки в игре |
 | [Better Auto Mechanics](https://github.com/Darkblader24/pz-better-auto-mechanics) | [Sandbox.json, 3 строки](better-auto-mechanics/Sandbox.json) (B42.23.0) | Ожидает проверки в игре |
