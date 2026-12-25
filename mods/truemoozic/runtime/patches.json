@@ -60,54 +60,6 @@
       ]
     },
     {
-      "source": "mods/True Moozic B42+ - The Music operating System for Project Zomboid SPMP/42/media/lua/server/TCServerCommands.lua",
-      "sha256": "26681d8a80c396d54d2664077f44c397c9a37bc167b9d11f7c35e533f17ed66e",
-      "changes": [
-        {
-          "line": 849,
-          "text": "CD Case - empty",
-          "key": "UI_HordeCoopRU_TrueMoozic_CdCaseEmpty"
-        },
-        {
-          "line": 928,
-          "text": "CD Case -",
-          "key": "UI_HordeCoopRU_TrueMoozic_CdCase"
-        }
-      ]
-    },
-    {
-      "source": "mods/True Moozic B42+ - The Music operating System for Project Zomboid SPMP/42/media/lua/server/TMJukeboxServerCommands.lua",
-      "sha256": "1327d34c483f1e196571290ae25fb303745be56d021062173a242cc92ef05127",
-      "changes": [
-        {
-          "line": 56,
-          "text": "Jukebox",
-          "key": "UI_HordeCoopRU_TrueMoozic_Jukebox"
-        }
-      ]
-    },
-    {
-      "source": "mods/True Moozic B42+ - The Music operating System for Project Zomboid SPMP/42/media/lua/server/TMSpeakerServerCommands.lua",
-      "sha256": "8a7ce9198da8892dd791cdb606d02d26653f45cb09549d2d158e3c6403036146",
-      "changes": [
-        {
-          "line": 188,
-          "text": "Speaker Wire Bundle (empty)",
-          "key": "UI_HordeCoopRU_TrueMoozic_SpeakerWireBundleEmpty"
-        },
-        {
-          "line": 190,
-          "text": "Speaker Wire Bundle (",
-          "key": "UI_HordeCoopRU_TrueMoozic_SpeakerWireBundle"
-        },
-        {
-          "line": 190,
-          "text": "ft)",
-          "key": "UI_HordeCoopRU_TrueMoozic_Feet"
-        }
-      ]
-    },
-    {
       "source": "mods/True Moozic B42+ - The Music operating System for Project Zomboid SPMP/42/media/lua/client/RadioCom/HiFiVehicleWindow.lua",
       "sha256": "80783fa2e20c4c0d3d8c05075dd84c13b3f84f261f53febc602bdd441460f2ec",
       "changes": [
@@ -292,42 +244,6 @@
           "line": 55,
           "text": "Open HiFi Stereo",
           "key": "UI_HordeCoopRU_TrueMoozic_OpenHifiStereo"
-        }
-      ]
-    },
-    {
-      "source": "mods/True Moozic B42+ - The Music operating System for Project Zomboid SPMP/42/media/lua/client/Context/Inventory/InvContextCDScratchDev.lua",
-      "sha256": "cc54503c45e333bd2ccd62f6b3cb0348b2b2ec00b89f94c6ab36815f2adb77e4",
-      "changes": [
-        {
-          "line": 81,
-          "text": "[TM] Set CD Scratch",
-          "key": "UI_HordeCoopRU_TrueMoozic_TmSetCdScratch"
-        },
-        {
-          "line": 86,
-          "text": "Clean (0%)",
-          "key": "UI_HordeCoopRU_TrueMoozic_Clean0"
-        },
-        {
-          "line": 87,
-          "text": "25% scratched",
-          "key": "UI_HordeCoopRU_TrueMoozic_25Scratched"
-        },
-        {
-          "line": 88,
-          "text": "50% scratched",
-          "key": "UI_HordeCoopRU_TrueMoozic_50Scratched"
-        },
-        {
-          "line": 89,
-          "text": "75% scratched",
-          "key": "UI_HordeCoopRU_TrueMoozic_75Scratched"
-        },
-        {
-          "line": 90,
-          "text": "100% scratched",
-          "key": "UI_HordeCoopRU_TrueMoozic_100Scratched"
         }
       ]
     },

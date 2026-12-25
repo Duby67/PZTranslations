@@ -58,11 +58,8 @@
 ### Музыка, видео и звуки
 
 - Smoking Sounds Overhaul
-- True Actions Dancing
 - True Moozic
 - True Moozic: Mixtape Megapack
-- True Music Jukebox
-- True Music Radio
 - VHS Collector's Rack
 
 ### Библиотеки и инструменты

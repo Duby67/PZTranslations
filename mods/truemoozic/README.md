@@ -4,6 +4,6 @@
 
 ## TrueMoozic
 
-ID перевода — `HordeCoopRU_TrueMoozic`. Версия — 0.2.2. Статус при переносе — К тестированию. Осталось ключей — 0, на проверку — 0.
+ID перевода — `HordeCoopRU_TrueMoozic`. Версия — 0.2.3. Имена, которые сервер присваивает предметам, остаются на языке оригинала.
 
 [Локальная сборка Lua](../../docs/LUA.md) — `uv run --locked python tools/build_lua.py truemoozic`. Требуется проверка в игре.

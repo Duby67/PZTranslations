@@ -6,6 +6,9 @@
 
 | Мод | Файл | Статус |
 | --- | --- | --- |
+| [True Actions Dancing](https://steamcommunity.com/sharedfiles/filedetails/?id=3650071729) | [200 строк интерфейса, журналов и карточек](trueactionsdancing/) (B42.23.0) | Ожидает проверки в игре |
+| [True Music Jukebox](https://steamcommunity.com/sharedfiles/filedetails/?id=3398874593) | [11 строк интерфейса и настроек](truemusicjukebox/) (B42.23.0) | Ожидает проверки в игре |
+| [True Music Radio](https://steamcommunity.com/sharedfiles/filedetails/?id=3631572046) | [8 строк для адаптации Lua](truemusicradio42/) (B42.23.0) | Ожидает проверки в игре |
 | [Here Goes the Sun](https://steamcommunity.com/sharedfiles/filedetails/?id=3618557184) | [Sandbox.json, 10 строк](heregoesthesun/Sandbox.json) (B42.23.0) | Ожидает проверки в игре |
 | [Lethal Stealth](https://steamcommunity.com/sharedfiles/filedetails/?id=3531611692) | [UI.json, 17 строк](ret-lethalstealth/UI.json) (B42.23.0) | Ожидает проверки в игре |
 | [Functional Gutters](https://steamcommunity.com/sharedfiles/filedetails/?id=3439305933) | [Надпись на панели водостока](functionalgutters/) (B42.23.0) | Ожидает проверки в игре |
