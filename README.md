@@ -50,7 +50,6 @@
 - Hoarder's Delight - Box & Carton Bulk Packing
 - More Damaged Objects
 - Neat Lockpicking
-- Repairable Windows
 - Sapph's Cooking
 - SaucedCarts - Pushable Carts
 - SaucedTrolleys - Custom Carts
@@ -76,15 +75,12 @@
 
 ### Механика, ремонт и появление транспорта
 
-- Better Auto Mechanics
 - More Car Features + Spawn Zones Expansion
 - More Immersive Vehicles
 - Nepenthe's Dismantle Any Car
 - Push Vehicle
 - Vanilla Vehicles Replacer (KI5)
 - Vehicle Military Zones
-- Vehicle Repair Overhaul
-- Vehicle Salvage Overhaul
 
 ### Библиотеки и инструменты
 

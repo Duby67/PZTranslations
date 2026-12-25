@@ -6,6 +6,9 @@
 
 | Мод | Файл | Статус |
 | --- | --- | --- |
+| [Repairable Windows](https://github.com/demiurgeQuantified/RepairableWindows) | [Sandbox.json, 6 строк](repairablewindows/Sandbox.json) (B42.23.0) | Ожидает проверки в игре |
+| [Vehicle Repair / Salvage Overhaul](https://github.com/ThisIsSP4RTAN/PZ-VehicleRepairOverhaul) | [Два модуля, 90 строк](vehiclerepairoverhaul/) (B42.23.0) | Ожидает проверки в игре |
+| [Better Auto Mechanics](https://github.com/Darkblader24/pz-better-auto-mechanics) | [Sandbox.json, 3 строки](better-auto-mechanics/Sandbox.json) (B42.23.0) | Ожидает проверки в игре |
 | [Military Tool Kit — Russian](https://steamcommunity.com/sharedfiles/filedetails/?id=3786187730) | [7 предметов и 4 строки для Lua](military-tool-kit/) (B42.23.0) | Ожидает проверки в игре |
 | [Tsar's Common Library](https://steamcommunity.com/sharedfiles/filedetails/?id=3402491515) | [11 строк интерфейса и названий](tsarslib/) (B42.23.0) | Ожидает проверки в игре |
 | [KI5RUS](https://steamcommunity.com/sharedfiles/filedetails/?id=3478743546) | [15 ключей и 7 строк для Lua](ki5rus/) (B42.23.0) | Ожидает проверки в игре |

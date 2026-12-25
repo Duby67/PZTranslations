@@ -27,7 +27,6 @@ mods/<slug>/
 
 - [1VCESTANDARD](1vcestandard/)
 - [amclub](amclub/)
-- [better-auto-mechanics](better-auto-mechanics/)
 - [BetterWalkieTalkies](betterwalkietalkies/)
 - [BobrMinigun](bobrminigun/)
 - [BuildingCraft](buildingcraft/)
@@ -49,7 +48,6 @@ mods/<slug>/
 - [phunsprinters2](phunsprinters2/)
 - [ProximityInventory](proximityinventory/)
 - [PushVehicle](pushvehicle/)
-- [RepairableWindows](repairablewindows/)
 - [RET_LethalStealth](ret-lethalstealth/)
 - [rSemiTruck](rsemitruck/)
 - [SapphCooking_B42](sapphcooking-b42/)
@@ -69,7 +67,6 @@ mods/<slug>/
 - [Tuna_VHS_Collector](tuna-vhs-collector/)
 - [UnseasonalWeather](unseasonalweather/)
 - [VanillaFoodsExpanded](vanillafoodsexpanded/)
-- [VehicleRepairOverhaul / VehicleSalvageOverhaulB42](vehiclerepairoverhaul/)
 - [VMZNEW](vmznew/)
 - [VVR](vvr/)
 - [WayMoreCars](waymorecars/)
