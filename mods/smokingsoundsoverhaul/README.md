@@ -4,4 +4,4 @@
 
 ## SmokingSoundsOverhaul
 
-ID перевода — `HordeCoopRU_SmokingSoundsOverhaul`. Версия — 0.2.2. Статус при переносе — К тестированию. Осталось ключей — 0, на проверку — 0.
+ID перевода — `HordeCoopRU_SmokingSoundsOverhaul`. Версия — 0.2.3. Требуется проверка в игре.
