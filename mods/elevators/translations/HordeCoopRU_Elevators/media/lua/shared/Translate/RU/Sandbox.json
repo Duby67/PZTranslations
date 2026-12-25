@@ -1,9 +1,9 @@
 {
-  "Sandbox_ELV_RequirePower": "Лифтам нужно электричество",
+  "Sandbox_ELV_RequirePower": "Для работы лифта требуется электричество",
   "Sandbox_ELV_RequirePower_tooltip": "Лифты работают только при наличии сетевого питания или работающего генератора. Отключите настройку, чтобы лифты работали всегда.",
-  "Sandbox_ELV_TicksPerFloor": "Дополнительное ожидание за этаж",
-  "Sandbox_ELV_TicksPerFloor_tooltip": "Сколько тактов действия добавляется за каждый этаж до места назначения.",
-  "Sandbox_ELV_WaitTicks": "Ожидание кабины",
+  "Sandbox_ELV_TicksPerFloor": "Время перемещения между этажами",
+  "Sandbox_ELV_TicksPerFloor_tooltip": "За каждый этаж пути к ожиданию добавляется указанное число тактов действия.",
+  "Sandbox_ELV_WaitTicks": "Время ожидания лифта",
   "Sandbox_ELV_WaitTicks_tooltip": "Базовое время ожидания в тактах действия. В основной игре большинство действий занимает от 100 до 300 тактов.",
   "Sandbox_Elevators": "Лифты"
 }

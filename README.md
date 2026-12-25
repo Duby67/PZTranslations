@@ -45,15 +45,9 @@
 
 - BuildingCraft
 - Elevators
-- Functional Gutters
 - HGO-Expansion-Exp
 - Hoarder's Delight - Box & Carton Bulk Packing
-- More Damaged Objects
-- Neat Lockpicking
-- Sapph's Cooking
-- SaucedCarts - Pushable Carts
-- SaucedTrolleys - Custom Carts
-- Vanilla Foods Expanded
+- SaucedCarts — Pushable Carts (включая SaucedTrolleys — Custom Carts)
 
 ### Мир, погода и зомби
 

@@ -17,6 +17,7 @@ mods/<slug>/
 | `name` | Строка | Название русификатора. |
 | `version` | Строка | Версия перевода в формате x.y.z. |
 | `source_workshop_id` | Строка цифр | ID оригинального мода в Steam Workshop. |
+| `optional_source_workshop_ids` | Массив строк, необязательно | Workshop ID дополнений, поддерживаемых тем же переводом. |
 | `game_build` | Строка | Версия игры, с которой проверена совместимость, или целевая версия с пометкой в README. |
 | `source_version` | Строка, необязательно | Версия оригинала, если автор её указывает. |
 | `translation_workshop_id` | Строка цифр, необязательно | ID собственной публикации после её создания. |
@@ -33,24 +34,19 @@ mods/<slug>/
 - [DRAW_ON_MAP](draw-on-map/)
 - [DynamicHordeEventsB42](dynamichordeeventsb42/)
 - [Elevators](elevators/)
-- [FunctionalGutters](functionalgutters/)
 - [HeavyOrdnance](heavyordnance/)
 - [HereGoesTheSun](heregoesthesun/)
 - [HGOEXP](hgoexp/)
 - [HNDLBR_Preppers](hndlbr-preppers/)
 - [MiniHealthPanel](minihealthpanel/)
 - [MoodleFramework](moodleframework/)
-- [MoreDamagedObjects](moredamagedobjects/)
-- [NeatLockpicking](neatlockpicking/)
 - [OCsPacking](ocspacking/)
 - [phunsprinters2](phunsprinters2/)
 - [ProximityInventory](proximityinventory/)
 - [PushVehicle](pushvehicle/)
 - [RET_LethalStealth](ret-lethalstealth/)
 - [rSemiTruck](rsemitruck/)
-- [SapphCooking_B42](sapphcooking-b42/)
-- [SaucedCarts](saucedcarts/)
-- [SaucedTrolleys](saucedtrolleys/)
+- [SaucedCarts и SaucedTrolleys](saucedcarts/)
 - [ShotgunTrajectory](shotguntrajectory/)
 - [SmokingSoundsOverhaul](smokingsoundsoverhaul/)
 - [StarlitLibrary](starlitlibrary/)
@@ -64,5 +60,4 @@ mods/<slug>/
 - [TrueMusicRadio42](truemusicradio42/)
 - [Tuna_VHS_Collector](tuna-vhs-collector/)
 - [UnseasonalWeather](unseasonalweather/)
-- [VanillaFoodsExpanded](vanillafoodsexpanded/)
 - [zReApoModernArmor](zreapomodernarmor/)

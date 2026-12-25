@@ -1,4 +1,5 @@
-name = "SaucedCarts — Русский перевод B42"
-version = "0.2.2"
+name = "SaucedCarts и SaucedTrolleys — Русский перевод B42"
+version = "0.3.0"
 source_workshop_id = "3651954650"
 game_build = "42.23.0"
+optional_source_workshop_ids = ["3653487630"]
