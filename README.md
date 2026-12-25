@@ -44,6 +44,7 @@
 
 ### Мир, погода и зомби
 
+- [Barricaded World - Extended Erosion](mods/barricaded-world/)
 - [Dynamic Horde Events](mods/dynamichordeeventsb42/)
 - [PhunSprinters 2](mods/phunsprinters2/)
 - [Unseasonal Weather](mods/unseasonalweather/)
