@@ -26,6 +26,8 @@ mods/<slug>/
 
 ## Каталог
 
+[Список по категориям](../README.md#список-модов).
+
 - [1VCESTANDARD](1vcestandard/)
 - [amclub](amclub/)
 - [BetterWalkieTalkies](betterwalkietalkies/)

@@ -1,18 +1,18 @@
-# Military Tool Kit и Sherman
+# Military Tool Kit — Russian
 
-Дополнение для [перевода Gergaziy](https://steamcommunity.com/sharedfiles/filedetails/?id=3786187730) версии 2.0.0, Build 42.23.0.
+[Russian translation on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3786187730) · Project Zomboid Build 42.23.0
 
-Добавьте семь записей в существующий `media/lua/shared/Translate/RU/ItemName.json`. Шесть относятся к [Military Tool Kit](https://steamcommunity.com/sharedfiles/filedetails/?id=2705406713), ещё одна — к глушителю [M4 Sherman](https://steamcommunity.com/sharedfiles/filedetails/?id=3783055980).
+Additions for [Gergaziy's Russian translation](https://steamcommunity.com/sharedfiles/filedetails/?id=3786187730), version 2.0.0.
 
-## Строки для автора Military Tool Kit
+Suggested integration: merge seven entries from [ItemName.json](ItemName.json) into the matching RU dictionary. Six belong to [Military Tool Kit](https://steamcommunity.com/sharedfiles/filedetails/?id=2705406713); one is the muffler name from [M4 Sherman](https://steamcommunity.com/sharedfiles/filedetails/?id=3783055980).
 
-Следующие надписи заданы в Lua. Для перевода автору оригинала нужно вынести их в `getText`.
+## Lua localization
 
-| Файл | Строка | Перевод |
+The following strings are hardcoded in Military Tool Kit. Move them into translation dictionaries and use `getText()`.
+
+| File | English | Russian |
 | --- | --- | --- |
 | `Papa_Chad_ModOptions.lua` | Fire Coaxial Weapon | Огонь из спаренного пулемёта |
 | `Papa_Chad_ModOptions.lua` | Disable PvP Damage (Tank) | Отключить урон от танка в PvP |
 | `Papa_Chad_Vehicle_Functions.lua` | THE WEAPON IS LOAD YOOO | Оружие уже заряжено! |
 | `Papa_Chad_Tank_Cannon.lua` | No ammo in AmmoStor! | В боеукладке нет подходящих боеприпасов! |
-
-Проверьте в игре названия боеприпасов, вооружения и глушителя. После адаптации Lua проверьте настройки и обе попытки зарядки при занятом орудии и при отсутствии подходящих боеприпасов.
