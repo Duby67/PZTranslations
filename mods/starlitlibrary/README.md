@@ -4,6 +4,6 @@
 
 ## StarlitLibrary
 
-ID перевода — `HordeCoopRU_StarlitLibrary`. Версия — 0.2.2. Статус при переносе — К тестированию. Осталось ключей — 0, на проверку — 0.
+ID перевода — `HordeCoopRU_StarlitLibrary`. Версия — 0.2.3.
 
-[Локальная сборка Lua](../../docs/LUA.md) — `uv run --locked python tools/build_lua.py starlitlibrary`. Требуется проверка в игре.
+Перевод предупреждения об устаревшей версии Starlit Library. Требуется проверка в игре.
