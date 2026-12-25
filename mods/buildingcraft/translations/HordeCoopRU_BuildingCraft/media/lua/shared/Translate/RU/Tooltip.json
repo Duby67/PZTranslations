@@ -43,7 +43,7 @@
   "Tooltip_GearButton": "Изменить прозрачность интерфейса",
   "Tooltip_IsAttachedFloor": "<RGB:0,1,0>С полом <LINE>",
   "Tooltip_IsNotAttachedFloor": "<RGB:1,0,0>Без пола <LINE>",
-  "Tooltip_SearchTileButton": "Пипетка позволяет быстро найти уже размещённую плитку",
+  "Tooltip_SearchTileButton": "Пипетка позволяет найти в меню уже размещённый объект",
   "Tooltip_TurnDirButton1": "Ручной поворот",
   "Tooltip_TurnDirButton2": "Автоматический поворот",
   "Tooltip_TypeBarbecue": "Гриль",
