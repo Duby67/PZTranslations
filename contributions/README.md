@@ -1,11 +1,16 @@
 # Переводы для авторов модов
 
-Улучшения существующей русской локализации, предназначенные для включения в оригинальные моды. Здесь хранятся готовые файлы перевода, без упаковки отдельного мода, собственного Mod ID и публикации в Workshop.
+Улучшения существующей русской локализации, предназначенные для включения в оригинальные моды. Добавляйте строки в одноимённые словари RU с сохранением остальных записей. Здесь хранятся файлы перевода и предложения по адаптации Lua, без упаковки отдельного мода, собственного Mod ID и публикации в Workshop.
 
 Для каждого мода указываем оригинал, файл и статус передачи. После включения перевода автором отмечаем это в каталоге.
 
 | Мод | Файл | Статус |
 | --- | --- | --- |
+| [Functional Gutters](https://steamcommunity.com/sharedfiles/filedetails/?id=3439305933) | [Надпись на панели водостока](functionalgutters/) (B42.23.0) | Ожидает проверки в игре |
+| [More Damaged Objects](https://steamcommunity.com/sharedfiles/filedetails/?id=3413150945) | [Действие для упавшего садового гнома](moredamagedobjects/ContextMenu.json) (B42.23.0) | Ожидает проверки в игре |
+| [Neat Lockpicking](https://steamcommunity.com/sharedfiles/filedetails/?id=3783535220) | [16 строк интерфейса и настроек](neatlockpicking/) (B42.23.0) | Ожидает проверки в игре |
+| [Sapph’s Cooking](https://steamcommunity.com/sharedfiles/filedetails/?id=3409143790) | [51 название блюд, предметов и рецептов](sapphcooking-b42/) (B42.23.0) | Ожидает проверки в игре |
+| [Vanilla Foods Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3577903007) | [12 строк для перевода Malevi4](vanillafoodsexpanded/) (B42.23.0) | Ожидает проверки в игре |
 | [More Car Features + Spawn Zones Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3520758551) | [1 ключ и 13 строк для Lua](waymorecars/) (B42.23.0) | Ожидает проверки в игре |
 | [Nepenthe's Dismantle Any Car](https://steamcommunity.com/sharedfiles/filedetails/?id=3428369137) | [3 строки о сварочной маске](nepwreckworkingcars/) (B42.23.0) | Ожидает проверки в игре |
 | [Vanilla Vehicles Replacer (KI5)](https://steamcommunity.com/sharedfiles/filedetails/?id=3423424077) | [Sandbox.json, 9 строк](vvr/Sandbox.json) (B42.23.0) | Ожидает проверки в игре |

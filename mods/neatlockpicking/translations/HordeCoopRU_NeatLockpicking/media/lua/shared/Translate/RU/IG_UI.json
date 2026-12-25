@@ -1,7 +1,0 @@
-{
-  "IGUI_ContextMenu_NeatLockpicking_Hotwire": "Завести без ключа",
-  "IGUI_NeatLockpicking_InstrLockpick": "Поднимайте штифты отмычкой снизу",
-  "IGUI_NeatLockpicking_ModOptions": "Взлом замков",
-  "IGUI_NeatLockpicking_NeedHotwireSkills": "Нужны навыки «Электрика» 1-го уровня и «Автомеханика» 2-го уровня или профессия «Взломщик».",
-  "IGUI_NeatLockpicking_OptColorLabels_tooltip": "Показывать номера штифтов и буквенные метки проводов. R — красный, Y — жёлтый, U — синий, G — зелёный, B — коричневый, P — фиолетовый, O — оранжевый, W — белый. По умолчанию отключено."
-}

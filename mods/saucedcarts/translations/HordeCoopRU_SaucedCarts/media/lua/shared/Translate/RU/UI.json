@@ -103,19 +103,8 @@
   "UI_optionscreen_binding_SaucedCarts_PushCart": "Толкать или отпустить тележку",
   "UI_optionscreen_binding_SaucedCarts_PushCart_tooltip": "Взяться за ближайшую тележку или отпустить ту, которую вы толкаете",
   "UI_SaucedCarts_BatteryFull": "Батарея уже заряжена",
-  "UI_HordeCoopRU_SaucedCarts_HeightUpDown": "Высота (вверх/вниз)",
-  "UI_HordeCoopRU_SaucedCarts_ForwardAwayToward": "Глубина (от себя/к себе)",
-  "UI_HordeCoopRU_SaucedCarts_LateralLeftRight": "Сдвиг (влево/вправо)",
-  "UI_HordeCoopRU_SaucedCarts_YawTurn": "Поворот",
-  "UI_HordeCoopRU_SaucedCarts_RollTilt": "Наклон",
-  "UI_HordeCoopRU_SaucedCarts_AttachmentTweaker": "НАСТРОЙКА КРЕПЛЕНИЙ [",
-  "UI_HordeCoopRU_SaucedCarts_Step2fRotStep0f": "Шаг: %.2f  |  Шаг поворота: %.0f",
-  "UI_HordeCoopRU_SaucedCarts_Scale": "Масштаб:",
-  "UI_HordeCoopRU_SaucedCarts_Offset": "СМЕЩЕНИЕ",
-  "UI_HordeCoopRU_SaucedCarts_Rotation": "ПОВОРОТ",
-  "UI_HordeCoopRU_SaucedCarts_XHeightYForwardZLateral": "X=Высота  Y=Глубина  Z=Сдвиг",
-  "UI_HordeCoopRU_SaucedCarts_RotyTurnRotzTiltLevel": "RotY=Поворот  RotZ=Наклон",
-  "UI_HordeCoopRU_SaucedCarts_Numpad0CopyValues": "[Num 0 — копировать значения]",
-  "UI_HordeCoopRU_SaucedCarts_ShoppingCart": "Тележка для покупок",
-  "UI_HordeCoopRU_SaucedCarts_AMetalShoppingCartGreatForHaulingSuppliesFromStores": "Металлическая тележка для покупок. В ней удобно возить припасы из магазинов."
+  "UI_HordeCoopRU_ShoppingCart_Name": "Магазинная тележка",
+  "UI_HordeCoopRU_ShoppingCart_Description": "Металлическая тележка для перевозки покупок.",
+  "UI_HordeCoopRU_TrolleyCart_Name": "Грузовая тележка",
+  "UI_HordeCoopRU_TrolleyCart_Description": "Удобная тележка для перевозки грузов."
 }

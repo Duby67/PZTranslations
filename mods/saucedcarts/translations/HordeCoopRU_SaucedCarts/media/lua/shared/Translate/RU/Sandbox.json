@@ -6,8 +6,6 @@
   "Sandbox_SaucedCarts_DurabilityMultiplier_tooltip": "Прочность тележки. 100 — стандартная, при 50 тележка ломается быстрее, при 200 служит дольше.",
   "Sandbox_SaucedCarts_EnableCorpseStorage": "Разрешить перевозку трупов [БЕТА]",
   "Sandbox_SaucedCarts_EnableCorpseStorage_tooltip": "Экспериментальная функция, по умолчанию отключена. Позволяет загружать трупы в тележку и выгружать их. Возьмитесь за тело, щёлкните правой кнопкой мыши и выберите «Погрузить труп в тележку». В тележке тела разлагаются как в основной игре и исчезают через срок, заданный в песочнице параметром HoursForCorpseRemoval. В сетевой игре функция ещё тестируется, возможны ошибки.",
-  "Sandbox_SaucedCarts_EnableDebugLogs": "Вести журнал отладки",
-  "Sandbox_SaucedCarts_EnableDebugLogs_tooltip": "Включает подробную запись событий в журнал. Если вы играете в режиме отладки Project Zomboid, отключите эту настройку для повышения производительности.",
   "Sandbox_SaucedCarts_EnableMod": "Включить мод",
   "Sandbox_SaucedCarts_EnableMod_tooltip": "Включает или отключает SaucedCarts.",
   "Sandbox_SaucedCarts_LoadedCartSpawns": "Тележки с грузом [БЕТА]",
