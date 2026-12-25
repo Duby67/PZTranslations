@@ -73,15 +73,6 @@
 - True Music Radio
 - VHS Collector's Rack
 
-### Механика, ремонт и появление транспорта
-
-- More Car Features + Spawn Zones Expansion
-- More Immersive Vehicles
-- Nepenthe's Dismantle Any Car
-- Push Vehicle
-- Vanilla Vehicles Replacer (KI5)
-- Vehicle Military Zones
-
 ### Библиотеки и инструменты
 
 - Moodle Framework
@@ -90,6 +81,7 @@
 ### Автомобили и мотоциклы
 
 - Autotsar Motorclub
+- Push Vehicle
 - W900 Semi-Truck
 
 ## Помощь с переводом
