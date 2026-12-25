@@ -2,7 +2,7 @@
 
 [Original mod on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3520758551) · Project Zomboid Build 42.23.0
 
-Merge [ContextMenu.json](ContextMenu.json) into the corresponding RU dictionary of [Malevi4's translation](https://steamcommunity.com/sharedfiles/filedetails/?id=3570260033). The message is shown when a vehicle battery is missing or discharged.
+Suggested integration: merge [ContextMenu.json](ContextMenu.json) into the corresponding RU dictionary of [Malevi4's translation](https://steamcommunity.com/sharedfiles/filedetails/?id=3570260033). The message is shown when a vehicle battery is missing or discharged.
 
 ## Key bindings
 

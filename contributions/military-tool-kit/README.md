@@ -4,7 +4,7 @@
 
 Additions for [Gergaziy's Russian translation](https://steamcommunity.com/sharedfiles/filedetails/?id=3786187730), version 2.0.0.
 
-Merge seven entries from [ItemName.json](ItemName.json) into the matching RU dictionary. Six belong to [Military Tool Kit](https://steamcommunity.com/sharedfiles/filedetails/?id=2705406713); one is the muffler name from [M4 Sherman](https://steamcommunity.com/sharedfiles/filedetails/?id=3783055980).
+Suggested integration: merge seven entries from [ItemName.json](ItemName.json) into the matching RU dictionary. Six belong to [Military Tool Kit](https://steamcommunity.com/sharedfiles/filedetails/?id=2705406713); one is the muffler name from [M4 Sherman](https://steamcommunity.com/sharedfiles/filedetails/?id=3783055980).
 
 ## Lua localization
 

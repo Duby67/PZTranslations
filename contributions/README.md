@@ -1,8 +1,8 @@
 # Russian localization contributions
 
-Translation files and localization suggestions for mod authors and maintainers of existing Russian translations for Project Zomboid Build 42.23.0.
+Suggested improvements to Russian localization for Project Zomboid Build 42.23.0.
 
-Open your mod's folder for the files and integration instructions. Merge the supplied entries into the matching translation dictionaries, preserving unrelated existing entries. Where Lua changes are needed, the folder documents the strings and integration points. These are not standalone Workshop mods.
+Each folder contains a proposed translation and, where useful, suggestions for integrating it. Authors decide which changes to adopt or adapt. These are not standalone Workshop mods.
 
 ## Catalog
 

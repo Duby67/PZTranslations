@@ -4,7 +4,7 @@
 
 Additions for [Malevi4's KI5RUS translation](https://steamcommunity.com/sharedfiles/filedetails/?id=3478743546).
 
-Merge the new entries into the matching files under `media/lua/shared/Translate/RU/`, preserving the existing entries.
+Suggested integration: merge the new entries into the matching files under `media/lua/shared/Translate/RU/`, preserving the existing entries.
 
 - [Chevrolet Camaro](https://steamcommunity.com/sharedfiles/filedetails/?id=2991201484): nine entries for The Big Bad Wolf, Nomad roof rack, front plows and spawn settings. The spiked plow uses the recipe name from `69camaroMakeFrontSpikedPlow`; the EN dictionary has a typo, `Spoiked`.
 - [Chevrolet Silverado PW](https://steamcommunity.com/sharedfiles/filedetails/?id=3152529790): vehicle name, front bumper, spoiler-equipped bed cover and sun visor.

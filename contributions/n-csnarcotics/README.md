@@ -2,7 +2,7 @@
 
 [Original mod on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3404956403) · Project Zomboid Build 42.23.0
 
-Merge the eight entries from [EN/UI.json](EN/UI.json) and [RU/UI.json](RU/UI.json) into the matching `42/media/lua/shared/Translate/{EN,RU}/UI.json` dictionaries. Do not replace the entire files.
+Suggested integration: merge the eight entries from [EN/UI.json](EN/UI.json) and [RU/UI.json](RU/UI.json) into the matching `42/media/lua/shared/Translate/{EN,RU}/UI.json` dictionaries. Do not replace the entire files.
 
 ### Lua integration
 
