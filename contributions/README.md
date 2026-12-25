@@ -6,6 +6,7 @@
 
 | Мод | Файл | Статус |
 | --- | --- | --- |
+| [KI5RUS](https://steamcommunity.com/sharedfiles/filedetails/?id=3478743546) | [13 ключей и две подсказки для Lua](ki5rus/) (B42.23.0) | Ожидает проверки в игре |
 | [CH Status HUD](https://steamcommunity.com/sharedfiles/filedetails/?id=3776182375) | [Sandbox.json](ch-status-hud/Sandbox.json), [UI.json](ch-status-hud/UI.json) и [названия цветов](ch-status-hud/README.md) (B42.23.0) | Готов к передаче автору |
 | [FWO Fitness Workout Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=2940354599) | [Sandbox.json](fwo-fitness-workout-overhaul/Sandbox.json) (33 ключа, B42.23.0) | Готов к передаче автору |
 | [FWO Working Bench Press & Treadmill](https://steamcommunity.com/sharedfiles/filedetails/?id=2940354599) | [IG_UI.json](fwo-bench-press-treadmill/IG_UI.json) (11 ключей), [Sandbox.json](fwo-bench-press-treadmill/Sandbox.json) (17 ключей, B42.23.0) | Готов к передаче автору |
