@@ -1,0 +1,8 @@
+{
+  "Sandbox_RepairableWindows": "Ремонт окон",
+  "Sandbox_RepairableWindows_BreakChance": "Вероятность разбить окно при снятии",
+  "Sandbox_RepairableWindows_BreakChance_option1": "Как в основной игре",
+  "Sandbox_RepairableWindows_BreakChance_option2": "Щадящий режим",
+  "Sandbox_RepairableWindows_BreakChance_option3": "Окна не разбиваются",
+  "Sandbox_RepairableWindows_BreakChance_tooltip": "Определяет риск разбить окно при снятии. При установке окна не разбиваются. <LINE> В режиме «Как в основной игре» риск на 2-м уровне составляет 45%%, а на 10-м — 5%%. <LINE> В щадящем режиме на 2-м уровне риск составляет 45%%, а на 7-м снижается до 0%%."
+}

@@ -1,0 +1,12 @@
+{
+  "ContextMenu_FillFuelPumpFromW900Cistern": "Перекачать топливо в колонку",
+  "ContextMenu_W900_LoadContainer": "Загрузить контейнер",
+  "ContextMenu_W900_UnloadContainerBack": "Выгрузить контейнер сзади",
+  "ContextMenu_W900_UnloadContainerLeft": "Выгрузить контейнер слева",
+  "ContextMenu_W900_UnloadContainerRight": "Выгрузить контейнер справа",
+  "IG_VehicleSlot_1": "Ячейка 1",
+  "IG_VehicleSlot_2": "Ячейка 2",
+  "IG_VehicleSlot_3": "Ячейка 3",
+  "IG_VehicleSlot_Empty": "Пусто",
+  "IG_VehicleSlot_NoVehicle": "Нет машины"
+}

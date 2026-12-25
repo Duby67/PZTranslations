@@ -1,0 +1,10 @@
+{
+  "ContextMenu_BuildingCraft": "Строительство",
+  "ContextMenu_BulbConversion": "Изменить цвет лампочки",
+  "ContextMenu_ConversionAll": "Все лампочки",
+  "ContextMenu_ConversionHalf": "Половину лампочек",
+  "ContextMenu_ConversionOne": "Одну лампочку",
+  "ContextMenu_ConversionTo": "Преобразовать в",
+  "ContextMenu_DeleteRamp": "Удалить пандус",
+  "ContextMenu_DeleteStreetCurb": "Удалить бордюр"
+}

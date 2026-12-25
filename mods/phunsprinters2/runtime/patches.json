@@ -1,0 +1,47 @@
+{
+  "id": "HordeCoopRU_phunsprinters2",
+  "require": "phunsprinters2",
+  "files": [
+    {
+      "source": "mods/PhunSprinters2/common/media/lua/client/PhunSprinters/ui/container.lua",
+      "sha256": "01e6ff63d791183869a1afa37577a1ce2e8d20f86cec9cea2f5b0c2eb19d3ddf",
+      "changes": [
+        {
+          "line": 39,
+          "text": "Dark:",
+          "key": "UI_HordeCoopRU_phunsprinters2_Dark"
+        },
+        {
+          "line": 41,
+          "text": "- Light level:",
+          "key": "UI_HordeCoopRU_phunsprinters2_LightLevel"
+        },
+        {
+          "line": 42,
+          "text": "- Fog density:",
+          "key": "UI_HordeCoopRU_phunsprinters2_FogDensity"
+        },
+        {
+          "line": 56,
+          "text": "Unknown",
+          "key": "UI_HordeCoopRU_phunsprinters2_Unknown"
+        },
+        {
+          "line": 82,
+          "text": "Dark:",
+          "key": "UI_HordeCoopRU_phunsprinters2_Dark"
+        },
+        {
+          "line": 84,
+          "text": "- Light level:",
+          "key": "UI_HordeCoopRU_phunsprinters2_LightLevel"
+        },
+        {
+          "line": 85,
+          "text": "- Fog density:",
+          "key": "UI_HordeCoopRU_phunsprinters2_FogDensity"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "UI_HordeCoopRU_DynamicHordeEventsB42_HordeIncoming": "ПРИБЛИЖАЕТСЯ ОРДА",
+  "UI_HordeCoopRU_DynamicHordeEventsB42_S0fTilesDExact": "%s | %.0f кл. | %d",
+  "UI_HordeCoopRU_DynamicHordeEventsB42_CataclysmHorde": "ОРДА КАТАКЛИЗМА",
+  "UI_HordeCoopRU_DynamicHordeEventsB42_S0fTilesDApprox": "%s | %.0f кл. | ~%d",
+  "UI_HordeCoopRU_DynamicHordeEventsB42_WanderingHorde": "БРОДЯЧАЯ ОРДА",
+  "UI_HordeCoopRU_DynamicHordeEventsB42_PassingS0fTilesD": "Мимо: %s | %.0f кл. | ~%d",
+  "UI_HordeCoopRU_DynamicHordeEventsB42_E": "В",
+  "UI_HordeCoopRU_DynamicHordeEventsB42_Se": "ЮВ",
+  "UI_HordeCoopRU_DynamicHordeEventsB42_S": "Ю",
+  "UI_HordeCoopRU_DynamicHordeEventsB42_Sw": "ЮЗ",
+  "UI_HordeCoopRU_DynamicHordeEventsB42_W": "З",
+  "UI_HordeCoopRU_DynamicHordeEventsB42_Nw": "СЗ",
+  "UI_HordeCoopRU_DynamicHordeEventsB42_N": "С",
+  "UI_HordeCoopRU_DynamicHordeEventsB42_Ne": "СВ"
+}

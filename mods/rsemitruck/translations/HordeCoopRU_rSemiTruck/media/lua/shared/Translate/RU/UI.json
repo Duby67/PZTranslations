@@ -1,0 +1,6 @@
+{
+  "UI_HordeCoopRU_rSemiTruck_DrainCistern": "Слить воду из цистерны",
+  "UI_HordeCoopRU_rSemiTruck_KeinPlatz": "(нет места)",
+  "UI_HordeCoopRU_rSemiTruck_YouAreNotAllowedToLoadThisClaimedVehicle": "Вы не можете погрузить эту машину без разрешения владельца.",
+  "UI_HordeCoopRU_rSemiTruck_YouAreNotAllowedToTowThisClaimedTrailer": "Вы не можете буксировать этот прицеп без разрешения владельца."
+}

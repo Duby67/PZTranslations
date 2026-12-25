@@ -1,0 +1,12 @@
+{
+  "Sandbox_PZTrueMusicSandbox_JukeboxCapacity": "Вместимость музыкального автомата",
+  "Sandbox_PZTrueMusicSandbox_JukeboxCapacity_tooltip": "Максимальный вес носителей в автомате — от 1 до 100 (предел игры). По умолчанию 100, этого хватит на сотни кассет, пластинок и компакт-дисков.",
+  "Sandbox_PZTrueMusicSandbox_MPSyncHandshake": "Одновременный запуск музыки в сетевой игре",
+  "Sandbox_PZTrueMusicSandbox_MPSyncHandshake_tooltip": "Только для сетевой игры. После нажатия «Играть» устройство проверяет готовность игроков поблизости, чтобы песня началась у всех одновременно. Задержка до двух секунд. При отключении (по умолчанию) музыка начинается почти сразу, а слушатели подключаются по ходу песни.",
+  "Sandbox_PZTrueMusicSandbox_SpawnTrueMoozicVan": "Разрешить появление фургона TrueMoozic StepVan",
+  "Sandbox_PZTrueMusicSandbox_StepVanTrunkBonus": "Увеличить багажник фургонов StepVan (+1000)",
+  "Sandbox_PZTrueMusicSandbox_StepVanTrunkBonus_option1": "Выкл. (как в основной игре)",
+  "Sandbox_PZTrueMusicSandbox_StepVanTrunkBonus_option2": "Вкл. (только StepVan из True Moozic)",
+  "Sandbox_PZTrueMusicSandbox_StepVanTrunkBonus_option3": "Все варианты StepVan",
+  "Sandbox_PZTrueMusicSandbox_StepVanTrunkBonus_tooltip": "Добавляет 1000 единиц вместимости багажника (со 160 до 1160). «Выкл.» сохраняет обычную вместимость. «Вкл.» действует только на фургон True Moozic. «Все» распространяется также на почтовые, рекламные и прочие фургоны StepVan. Действует на вновь появившиеся машины."
+}

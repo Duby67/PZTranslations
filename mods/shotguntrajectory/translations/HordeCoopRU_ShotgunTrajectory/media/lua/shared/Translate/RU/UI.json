@@ -1,0 +1,9 @@
+{
+  "UI_Options_ShotgunTrajectory_Damage1": "Шрифт урона 1",
+  "UI_Options_ShotgunTrajectory_Damage2": "Шрифт урона 2",
+  "UI_Options_ShotgunTrajectory_Damage3": "Шрифт урона 3",
+  "UI_Options_ShotgunTrajectory_Damage4": "Шрифт урона 4",
+  "UI_Options_ShotgunTrajectory_DamageFont": "Шрифт урона",
+  "UI_Options_ShotgunTrajectory_isOpenDamage": "Показывать урон числами",
+  "UI_Options_ShotgunTrajectory_isPlayerStart": "Рассчитывать траекторию от позиции персонажа"
+}

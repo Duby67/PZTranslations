@@ -1,0 +1,5 @@
+{
+  "Sandbox_BetterWalkieTalkies": "Better Walkie Talkies",
+  "Sandbox_BetterWalkieTalkies_BatteryDrain": "Расход заряда раций в инвентаре",
+  "Sandbox_BetterWalkieTalkies_BatteryDrain_tooltip": "Включённые рации расходуют заряд, даже когда персонаж не держит их в руках. Отключите настройку, чтобы вернуть стандартное поведение игры."
+}

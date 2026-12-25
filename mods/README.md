@@ -1,0 +1,60 @@
+# Русификаторы
+
+Один каталог на оригинальный мод. Используйте короткий стабильный slug в нижнем регистре с дефисами.
+
+```text
+mods/<slug>/
+├── mod.toml
+├── README.md
+├── CHANGELOG.md
+└── translations/
+```
+
+Метаданные `mod.toml`:
+
+| Поле | Тип | Значение |
+| --- | --- | --- |
+| `name` | Строка | Название русификатора. |
+| `version` | Строка | Версия перевода в формате x.y.z. |
+| `source_workshop_id` | Строка цифр | ID оригинального мода в Steam Workshop. |
+| `optional_source_workshop_ids` | Массив строк, необязательно | Workshop ID дополнений, поддерживаемых тем же переводом. |
+| `game_build` | Строка | Версия игры, с которой проверена совместимость, или целевая версия с пометкой в README. |
+| `source_version` | Строка, необязательно | Версия оригинала, если автор её указывает. |
+| `translation_workshop_id` | Строка цифр, необязательно | ID собственной публикации после её создания. |
+
+Не подставляйте вымышленные значения для ещё не опубликованного перевода. Каталог `translations/` содержит только редактируемые данные локализации. Если потребуются игровые хуки, выделите их отдельно в `runtime/` после проверки оригинала.
+
+## Каталог
+
+[Список по категориям](../README.md#список-модов).
+
+- [1VCESTANDARD](1vcestandard/)
+- [amclub](amclub/)
+- [BetterWalkieTalkies](betterwalkietalkies/)
+- [BobrMinigun](bobrminigun/)
+- [BuildingCraft](buildingcraft/)
+- [DRAW_ON_MAP](draw-on-map/)
+- [DynamicHordeEventsB42](dynamichordeeventsb42/)
+- [Elevators](elevators/)
+- [HeavyOrdnance](heavyordnance/)
+- [HGOEXP](hgoexp/)
+- [HNDLBR_Preppers](hndlbr-preppers/)
+- [MiniHealthPanel](minihealthpanel/)
+- [MoodleFramework](moodleframework/)
+- [OCsPacking](ocspacking/)
+- [phunsprinters2](phunsprinters2/)
+- [ProximityInventory](proximityinventory/)
+- [PushVehicle](pushvehicle/)
+- [rSemiTruck](rsemitruck/)
+- [SaucedCarts и SaucedTrolleys](saucedcarts/)
+- [ShotgunTrajectory](shotguntrajectory/)
+- [SmokingSoundsOverhaul](smokingsoundsoverhaul/)
+- [StarlitLibrary](starlitlibrary/)
+- [SWMG](swmg/)
+- [TMMMB42.13+](tmmmb42-13/)
+- [TombBodyCustom](tombbodycustom/)
+- [TraitsAsSkills_MoreTraits](traitsasskills-moretraits/)
+- [TrueMoozic](truemoozic/)
+- [Tuna_VHS_Collector](tuna-vhs-collector/)
+- [UnseasonalWeather](unseasonalweather/)
+- [zReApoModernArmor](zreapomodernarmor/)

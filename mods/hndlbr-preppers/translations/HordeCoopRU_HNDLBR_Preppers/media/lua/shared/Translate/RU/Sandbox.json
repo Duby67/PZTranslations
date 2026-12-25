@@ -1,0 +1,17 @@
+{
+  "Sandbox_HNDLBR": "Выживальщики Handlebar",
+  "Sandbox_HNDLBR_DoomsdayPrepperChance": "Вероятность появления выживальщика",
+  "Sandbox_HNDLBR_PrepperChance": "Вероятность появления выживальщика",
+  "Sandbox_HNDLBR_PrepperWeaponPack_option6": "Оружие Guns of Marz",
+  "Sandbox_HNDLBR_DoomsdayPrepperChance_tooltip": "Частота появления выживальщиков, готовившихся к концу света. У них больше военного снаряжения. Значения выше 0,015 (примерно 1 из 6000) могут повлиять на баланс.",
+  "Sandbox_HNDLBR_PrepperChance_tooltip": "Частота появления выживальщиков. Значения выше 0,15 (примерно 1 из 600) могут повлиять на баланс. ",
+  "Sandbox_HNDLBR_PrepperWeaponPack": "Набор оружия",
+  "Sandbox_HNDLBR_PrepperWeaponPack_option1": "Основная игра",
+  "Sandbox_HNDLBR_PrepperWeaponPack_option2": "Набор Vanilla Firearms Expansion",
+  "Sandbox_HNDLBR_PrepperWeaponPack_option3": "Britas (не поддерживается)",
+  "Sandbox_HNDLBR_PrepperWeaponPack_option4": "Набор Guns of 93",
+  "Sandbox_HNDLBR_PrepperWeaponPack_option5": "Firearms B41 Revamped (не поддерживается)",
+  "Sandbox_HNDLBR_PrepperWeaponPack_option7": "Набор Vanilla Weapons PLUS",
+  "Sandbox_HNDLBR_PrepperWeaponPack_option8": "Набор Gael Gun Store",
+  "Sandbox_HNDLBR_PrepperWeaponPack_tooltip": "Выберите набор оружия, с которым будут появляться выживальщики."
+}

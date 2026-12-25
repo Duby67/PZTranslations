@@ -1,0 +1,17 @@
+{
+  "Sandbox_VRO": "Ремонт транспорта",
+  "Sandbox_VRO_DisableDiminishingRepairs": "Сохранять эффективность ремонта",
+  "Sandbox_VRO_DisableDiminishingRepairs_tooltip": "Счётчик ремонтов детали не увеличивается. Последующие ремонты не становятся сложнее и сохраняют эффективность. Не действует при старой системе ремонта.",
+  "Sandbox_VRO_DisableUninstallRequirement": "Ремонт без снятия соседних деталей",
+  "Sandbox_VRO_DisableUninstallRequirement_tooltip": "Можно ремонтировать тормоза и подвеску, не снимая колёс, а также чинить окна, не снимая броню. Не действует при старой системе ремонта.",
+  "Sandbox_VRO_EnableEngineRebuild": "Капитальный ремонт двигателя",
+  "Sandbox_VRO_EnableEngineRebuild_tooltip": "Разрешает капитальный ремонт двигателя. Если включён Project Summer Car или другой мод на ремонт двигателя, настройка не действует.",
+  "Sandbox_VRO_RepairFullyBrokenParts": "Ремонт полностью сломанных деталей",
+  "Sandbox_VRO_RepairFullyBrokenParts_tooltip": "Разрешает ремонт деталей с прочностью 0 в инвентаре и на машине. Полностью разбитые стёкла и разрушенные шины починить нельзя. Не действует при старой системе ремонта.",
+  "Sandbox_VRO_SearchNearbyGroundItems": "Искать материалы на земле",
+  "Sandbox_VRO_SearchNearbyGroundItems_tooltip": "Позволяет использовать материалы и инструменты, лежащие на земле в пределах досягаемости.",
+  "Sandbox_VRO_UseNearbyContainers": "Искать материалы в ближайших контейнерах",
+  "Sandbox_VRO_UseNearbyContainers_tooltip": "Позволяет использовать материалы и инструменты из ближайших доступных контейнеров, не перекладывая их в инвентарь.",
+  "Sandbox_VRO_UseVanillaFixingRecipes": "Старая система ремонта",
+  "Sandbox_VRO_UseVanillaFixingRecipes_tooltip": "Позволяет ремонтировать детали на месте без сварочной маски, звуков и анимаций."
+}

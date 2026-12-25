@@ -1,0 +1,82 @@
+{
+  "id": "HordeCoopRU_DynamicHordeEventsB42",
+  "require": "DynamicHordeEventsB42",
+  "files": [
+    {
+      "source": "mods/DynamicHordeEvents/42/media/lua/client/DHE_UI.lua",
+      "sha256": "e84f8ab4f307b0bc549a073be4deb8b950adadbbbe8b1ce0bacb41bd887248be",
+      "changes": [
+        {
+          "line": 40,
+          "text": "E",
+          "key": "UI_HordeCoopRU_DynamicHordeEventsB42_E"
+        },
+        {
+          "line": 41,
+          "text": "SE",
+          "key": "UI_HordeCoopRU_DynamicHordeEventsB42_Se"
+        },
+        {
+          "line": 42,
+          "text": "S",
+          "key": "UI_HordeCoopRU_DynamicHordeEventsB42_S"
+        },
+        {
+          "line": 43,
+          "text": "SW",
+          "key": "UI_HordeCoopRU_DynamicHordeEventsB42_Sw"
+        },
+        {
+          "line": 44,
+          "text": "W",
+          "key": "UI_HordeCoopRU_DynamicHordeEventsB42_W"
+        },
+        {
+          "line": 45,
+          "text": "NW",
+          "key": "UI_HordeCoopRU_DynamicHordeEventsB42_Nw"
+        },
+        {
+          "line": 46,
+          "text": "N",
+          "key": "UI_HordeCoopRU_DynamicHordeEventsB42_N"
+        },
+        {
+          "line": 47,
+          "text": "NE",
+          "key": "UI_HordeCoopRU_DynamicHordeEventsB42_Ne"
+        },
+        {
+          "line": 187,
+          "text": "HORDE INCOMING",
+          "key": "UI_HordeCoopRU_DynamicHordeEventsB42_HordeIncoming"
+        },
+        {
+          "line": 188,
+          "text": "%s | %.0f tiles | %d",
+          "key": "UI_HordeCoopRU_DynamicHordeEventsB42_S0fTilesDExact"
+        },
+        {
+          "line": 191,
+          "text": "CATACLYSM HORDE",
+          "key": "UI_HordeCoopRU_DynamicHordeEventsB42_CataclysmHorde"
+        },
+        {
+          "line": 192,
+          "text": "%s | %.0f tiles | ~%d",
+          "key": "UI_HordeCoopRU_DynamicHordeEventsB42_S0fTilesDApprox"
+        },
+        {
+          "line": 195,
+          "text": "WANDERING HORDE",
+          "key": "UI_HordeCoopRU_DynamicHordeEventsB42_WanderingHorde"
+        },
+        {
+          "line": 196,
+          "text": "passing %s | %.0f tiles | ~%d",
+          "key": "UI_HordeCoopRU_DynamicHordeEventsB42_PassingS0fTilesD"
+        }
+      ]
+    }
+  ]
+}

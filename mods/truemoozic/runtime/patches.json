@@ -1,0 +1,298 @@
+{
+  "id": "HordeCoopRU_TrueMoozic",
+  "require": "TrueMoozic",
+  "files": [
+    {
+      "source": "mods/True Moozic B42+ - The Music operating System for Project Zomboid SPMP/42/media/lua/client/TCDisassembleMenu.lua",
+      "sha256": "32beee5908d516a1f5cc0a5df1d7c8ab225b20ad1831809551560bb6425d3fe2",
+      "changes": [
+        {
+          "line": 53,
+          "text": "Error: Invalid item for disassembly.",
+          "key": "UI_HordeCoopRU_TrueMoozic_ErrorInvalidItemForDisassembly"
+        },
+        {
+          "line": 62,
+          "text": "Error: Item missing type info.",
+          "key": "UI_HordeCoopRU_TrueMoozic_ErrorItemMissingTypeInfo"
+        },
+        {
+          "line": 119,
+          "text": "Error: Disassembly action unavailable.",
+          "key": "UI_HordeCoopRU_TrueMoozic_ErrorDisassemblyActionUnavailable"
+        },
+        {
+          "line": 122,
+          "text": "Error: Disassembly action unavailable.",
+          "key": "UI_HordeCoopRU_TrueMoozic_ErrorDisassemblyActionUnavailable"
+        },
+        {
+          "line": 133,
+          "text": "Error: Disassembly action unavailable.",
+          "key": "UI_HordeCoopRU_TrueMoozic_ErrorDisassemblyActionUnavailable"
+        },
+        {
+          "line": 144,
+          "text": "Error: Disassembly action unavailable.",
+          "key": "UI_HordeCoopRU_TrueMoozic_ErrorDisassemblyActionUnavailable"
+        },
+        {
+          "line": 171,
+          "text": "Error: No valid tool for disassembly.",
+          "key": "UI_HordeCoopRU_TrueMoozic_ErrorNoValidToolForDisassembly"
+        },
+        {
+          "line": 296,
+          "text": "Disassemble",
+          "key": "UI_HordeCoopRU_TrueMoozic_Disassemble"
+        }
+      ]
+    },
+    {
+      "source": "mods/True Moozic B42+ - The Music operating System for Project Zomboid SPMP/42/media/lua/client/TMJukeboxContext.lua",
+      "sha256": "38a0e13046cdf1f3d7e351dae29060e2c2d77af059408cc771d9b92f8f97fc8a",
+      "changes": [
+        {
+          "line": 41,
+          "text": "Jukebox",
+          "key": "UI_HordeCoopRU_TrueMoozic_Jukebox"
+        }
+      ]
+    },
+    {
+      "source": "mods/True Moozic B42+ - The Music operating System for Project Zomboid SPMP/42/media/lua/client/RadioCom/HiFiVehicleWindow.lua",
+      "sha256": "80783fa2e20c4c0d3d8c05075dd84c13b3f84f261f53febc602bdd441460f2ec",
+      "changes": [
+        {
+          "line": 334,
+          "text": "HiFi Stereo (Vehicle)",
+          "key": "UI_HordeCoopRU_TrueMoozic_HifiStereoVehicle"
+        },
+        {
+          "line": 366,
+          "text": "HiFi Stereo (Vehicle)",
+          "key": "UI_HordeCoopRU_TrueMoozic_HifiStereoVehicle"
+        }
+      ]
+    },
+    {
+      "source": "mods/True Moozic B42+ - The Music operating System for Project Zomboid SPMP/42/media/lua/client/RadioCom/HiFiWindow.lua",
+      "sha256": "f832087325e4e53235913419d89cc6702d6008373bfb7e113f1d7fa4b4481180",
+      "changes": [
+        {
+          "line": 143,
+          "text": "Vinyl",
+          "key": "UI_HordeCoopRU_TrueMoozic_Vinyl"
+        },
+        {
+          "line": 153,
+          "text": "Cassette",
+          "key": "UI_HordeCoopRU_TrueMoozic_Cassette"
+        },
+        {
+          "line": 252,
+          "text": "HiFi Stereo",
+          "key": "UI_HordeCoopRU_TrueMoozic_HifiStereo"
+        },
+        {
+          "line": 294,
+          "text": "HiFi Stereo",
+          "key": "UI_HordeCoopRU_TrueMoozic_HifiStereo"
+        }
+      ]
+    },
+    {
+      "source": "mods/True Moozic B42+ - The Music operating System for Project Zomboid SPMP/42/media/lua/client/RadioCom/ISTCBoomboxWindow.lua",
+      "sha256": "050fe51e5031a93c69e697bb16f97b81c77630294adf0c3ac149b5350c3f0b17",
+      "changes": [
+        {
+          "line": 473,
+          "text": "Radio/Television Window",
+          "key": "UI_HordeCoopRU_TrueMoozic_RadioTelevisionWindow"
+        }
+      ]
+    },
+    {
+      "source": "mods/True Moozic B42+ - The Music operating System for Project Zomboid SPMP/42/media/lua/client/TimedActions/ISMusicPlayerToggleAnimAction.lua",
+      "sha256": "4038873ba4d40346d729bc0de2926de50576c4d618488326f1f9892a576e3298",
+      "changes": [
+        {
+          "line": 15,
+          "text": "Toggle Music Player",
+          "key": "UI_HordeCoopRU_TrueMoozic_ToggleMusicPlayer"
+        }
+      ]
+    },
+    {
+      "source": "mods/True Moozic B42+ - The Music operating System for Project Zomboid SPMP/42/media/lua/client/RadioCom/Panels/HiFiCassettePanel.lua",
+      "sha256": "c578c31bc43ab2cb5001d663155e05f1944897de5395e675d021e983a81a391a",
+      "changes": [
+        {
+          "line": 56,
+          "text": "Drag a Cassette here",
+          "key": "UI_HordeCoopRU_TrueMoozic_DragACassetteHere"
+        },
+        {
+          "line": 216,
+          "text": "Stop",
+          "key": "UI_HordeCoopRU_TrueMoozic_Stop"
+        },
+        {
+          "line": 235,
+          "text": "Play",
+          "key": "UI_HordeCoopRU_TrueMoozic_Play"
+        },
+        {
+          "line": 236,
+          "text": "Cassette Ready",
+          "key": "UI_HordeCoopRU_TrueMoozic_CassetteReady"
+        },
+        {
+          "line": 241,
+          "text": "Play",
+          "key": "UI_HordeCoopRU_TrueMoozic_Play"
+        },
+        {
+          "line": 242,
+          "text": "No Cassette",
+          "key": "UI_HordeCoopRU_TrueMoozic_NoCassette"
+        }
+      ]
+    },
+    {
+      "source": "mods/True Moozic B42+ - The Music operating System for Project Zomboid SPMP/42/media/lua/client/RadioCom/Panels/HiFiCDPanel.lua",
+      "sha256": "af7784d11ad3d874471d16d913de9f14b964219aa25531752beca2a24668d17d",
+      "changes": [
+        {
+          "line": 52,
+          "text": "Drag a CD here",
+          "key": "UI_HordeCoopRU_TrueMoozic_DragACdHere"
+        },
+        {
+          "line": 260,
+          "text": "Stop",
+          "key": "UI_HordeCoopRU_TrueMoozic_Stop"
+        },
+        {
+          "line": 290,
+          "text": "Play",
+          "key": "UI_HordeCoopRU_TrueMoozic_Play"
+        },
+        {
+          "line": 291,
+          "text": "CD Ready",
+          "key": "UI_HordeCoopRU_TrueMoozic_CdReady"
+        },
+        {
+          "line": 296,
+          "text": "Play",
+          "key": "UI_HordeCoopRU_TrueMoozic_Play"
+        },
+        {
+          "line": 297,
+          "text": "No CD",
+          "key": "UI_HordeCoopRU_TrueMoozic_NoCd"
+        }
+      ]
+    },
+    {
+      "source": "mods/True Moozic B42+ - The Music operating System for Project Zomboid SPMP/42/media/lua/client/RadioCom/Panels/HiFiVinylPanel.lua",
+      "sha256": "a89b08d0f6ad4a7e016b75b53c56604ad26b71766c9ed04fc2ea0c9b4cb6ca5d",
+      "changes": [
+        {
+          "line": 56,
+          "text": "Drag a Vinyl here",
+          "key": "UI_HordeCoopRU_TrueMoozic_DragAVinylHere"
+        },
+        {
+          "line": 200,
+          "text": "Stop",
+          "key": "UI_HordeCoopRU_TrueMoozic_Stop"
+        },
+        {
+          "line": 217,
+          "text": "Play",
+          "key": "UI_HordeCoopRU_TrueMoozic_Play"
+        },
+        {
+          "line": 218,
+          "text": "Vinyl Ready",
+          "key": "UI_HordeCoopRU_TrueMoozic_VinylReady"
+        },
+        {
+          "line": 223,
+          "text": "Play",
+          "key": "UI_HordeCoopRU_TrueMoozic_Play"
+        },
+        {
+          "line": 224,
+          "text": "No Vinyl",
+          "key": "UI_HordeCoopRU_TrueMoozic_NoVinyl"
+        }
+      ]
+    },
+    {
+      "source": "mods/True Moozic B42+ - The Music operating System for Project Zomboid SPMP/42/media/lua/client/Context/Inventory/HiFiContextMenu.lua",
+      "sha256": "63e19d3e1204f36978ec488aa0e058e22f67c0e0991ad393f7707f616324afac",
+      "changes": [
+        {
+          "line": 46,
+          "text": "Open HiFi Stereo",
+          "key": "UI_HordeCoopRU_TrueMoozic_OpenHifiStereo"
+        },
+        {
+          "line": 55,
+          "text": "Open HiFi Stereo",
+          "key": "UI_HordeCoopRU_TrueMoozic_OpenHifiStereo"
+        }
+      ]
+    },
+    {
+      "source": "mods/True Moozic B42+ - The Music operating System for Project Zomboid SPMP/42/media/lua/client/Context/Inventory/InvContextFlipMedia.lua",
+      "sha256": "026d6f6b3fa9a1821f4584d11735cc78f4eee24007b8c2061a432ed2e3499381",
+      "changes": [
+        {
+          "line": 37,
+          "text": "Flip Cassette",
+          "key": "UI_HordeCoopRU_TrueMoozic_FlipCassette"
+        },
+        {
+          "line": 39,
+          "text": "Flip Vinyl",
+          "key": "UI_HordeCoopRU_TrueMoozic_FlipVinyl"
+        }
+      ]
+    },
+    {
+      "source": "mods/True Moozic B42+ - The Music operating System for Project Zomboid SPMP/42/media/lua/client/Context/Inventory/InvContextVinylAlbum.lua",
+      "sha256": "436b38751aa5e42f361c95a62dfe856a35659e6260f6965f25055bf53f11ea78",
+      "changes": [
+        {
+          "line": 327,
+          "text": "No cover preview available",
+          "key": "UI_HordeCoopRU_TrueMoozic_NoCoverPreviewAvailable"
+        },
+        {
+          "line": 414,
+          "text": "Remove Vinyl",
+          "key": "UI_HordeCoopRU_TrueMoozic_RemoveVinyl"
+        },
+        {
+          "line": 416,
+          "text": "Insert Vinyl",
+          "key": "UI_HordeCoopRU_TrueMoozic_InsertVinyl"
+        },
+        {
+          "line": 424,
+          "text": "No matching vinyl in inventory",
+          "key": "UI_HordeCoopRU_TrueMoozic_NoMatchingVinylInInventory"
+        },
+        {
+          "line": 429,
+          "text": "Inspect Cover",
+          "key": "UI_HordeCoopRU_TrueMoozic_InspectCover"
+        }
+      ]
+    }
+  ]
+}

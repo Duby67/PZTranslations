@@ -1,0 +1,13 @@
+{
+  "IGUI_BenchPress": "Жим лёжа",
+  "IGUI_BenchPress_Tooltip": "Выполнить жим лёжа",
+  "IGUI_Treadmill": "Беговая дорожка",
+  "IGUI_Treadmill_Tooltip": "Бежать на дорожке",
+  "IGUI_bench_rotate_bug": "Ошибка. Поверните или передвиньте скамью.",
+  "IGUI_heavy": "На мне слишком много вещей. Надо разгрузиться.",
+  "IGUI_low_endurance": "У меня совсем не осталось сил.",
+  "IGUI_need_barbell": "Для этого упражнения нужна штанга или две гантели.",
+  "IGUI_pain": "Мне слишком больно.",
+  "IGUI_sitting": "Сначала нужно встать.",
+  "IGUI_treadmill_needs_electricity": "Беговой дорожке нужно электричество."
+}

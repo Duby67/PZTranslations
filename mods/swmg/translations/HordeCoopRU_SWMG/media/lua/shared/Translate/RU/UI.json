@@ -1,0 +1,12 @@
+{
+  "UI_optionscreen_binding_Gunworks_BipodMode": "Gunworks — сменить режим сошек",
+  "UI_optionscreen_binding_Gunworks_BipodPlace": "Gunworks — установить сошки (ручной режим)",
+  "UI_optionscreen_binding_Gunworks_OpenLoaderUI": "Gunworks — открыть меню заряжания",
+  "UI_optionscreen_binding_Gunworks_SwitchFirerate": "Gunworks — сменить режим огня",
+  "UI_optionscreen_binding_Gunworks_UnderbarrelUse": "Gunworks — переключить подствольный гранатомёт",
+  "UI_HordeCoopRU_SWMG_Install": "Установить",
+  "UI_HordeCoopRU_SWMG_UsingOne": "с помощью предмета",
+  "UI_HordeCoopRU_SWMG_SelectAnInstallationOutcomeFor": "Выберите вариант установки для предмета",
+  "UI_HordeCoopRU_SWMG_UsingUnderbarrelWeapon": "Выбрано подствольное оружие",
+  "UI_HordeCoopRU_SWMG_UsingMainWeapon": "Выбрано основное оружие"
+}

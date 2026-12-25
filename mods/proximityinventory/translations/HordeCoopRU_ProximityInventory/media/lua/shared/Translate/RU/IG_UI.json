@@ -1,0 +1,9 @@
+{
+  "IGUI_ProxInv_Context_ForceSelectOff": "Закрепить общий список",
+  "IGUI_ProxInv_Context_ForceSelectOn": "Открепить общий список",
+  "IGUI_ProxInv_Context_HighlightOff": "Включить подсветку",
+  "IGUI_ProxInv_Context_HighlightOn": "Отключить подсветку",
+  "IGUI_ProxInv_InventoryName": "Предметы рядом",
+  "IGUI_ProxInv_Text_ForceSelectOff": "Общий список не закреплён",
+  "IGUI_ProxInv_Text_ForceSelectOn": "Общий список закреплён"
+}

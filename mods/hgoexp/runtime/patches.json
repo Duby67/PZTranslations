@@ -1,0 +1,28 @@
+{
+  "id": "HordeCoopRU_HGOEXP",
+  "require": "HGOEXP",
+  "files": [
+    {
+      "source": "mods/HGO-Expansion-Exp/42/media/lua/client/HGO_GrowBoxPatch_Client.lua",
+      "sha256": "99f8398c39c31b0c1aadd058ed0624a782d051d814f89f13af6d773c134c3275",
+      "changes": [
+        {
+          "line": 18,
+          "text": "Need a Dirtbag to plant.",
+          "key": "UI_HordeCoopRU_HGOEXP_NeedADirtbagToPlant"
+        }
+      ]
+    },
+    {
+      "source": "mods/HGO-Expansion-Exp/42/media/lua/shared/PostByPigeon/PostByPigeon_Utils.lua",
+      "sha256": "409109d41e1b6811b0a4768347c64908b1b5593dcf5cb1724fd663df30dbe68e",
+      "changes": [
+        {
+          "line": 662,
+          "text": "Unnamed Loft",
+          "key": "UI_HordeCoopRU_HGOEXP_UnnamedLoft"
+        }
+      ]
+    }
+  ]
+}
