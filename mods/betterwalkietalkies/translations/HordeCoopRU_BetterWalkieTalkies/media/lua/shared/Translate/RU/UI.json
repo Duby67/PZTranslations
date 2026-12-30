@@ -7,7 +7,7 @@
   "UI_BetterWalkieTalkies_HearRadioPTTClicks_tooltip": "Воспроизводить щелчки при передаче вами или другими игроками на том же канале. Отключение звука действует только у вас.",
   "UI_BetterWalkieTalkies_LowBatteryBeep": "Звуковой сигнал низкого заряда",
   "UI_BetterWalkieTalkies_LowBatteryBeep_tooltip": "При низком заряде активной рации вы услышите предупреждение.",
-  "UI_BetterWalkieTalkies_LowBatteryThreshold": "Порог низкого заряда (%)",
+  "UI_BetterWalkieTalkies_LowBatteryThreshold": "Порог низкого заряда (%%)",
   "UI_BetterWalkieTalkies_LowBatteryThreshold_tooltip": "При указанном уровне заряда прозвучит сигнал. Когда заряд снизится до половины этого значения, сигнал начнёт повторяться.",
   "UI_BetterWalkieTalkies_ModOptions": "Better Walkie Talkies",
   "UI_BetterWalkieTalkies_RadioPTTKey": "Клавиша передачи по рации",

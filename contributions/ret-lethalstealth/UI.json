@@ -14,6 +14,6 @@
   "UI_options_SMP_LethalStealth_ShowContextualMenu_tooltip": "Показывать команду «Лечь» в контекстном меню. <LINE>Рекомендуется: <RGB:0,1,0> <SPACE>[Вкл.]",
   "UI_options_SMP_LethalStealth_ShowHud": "Показывать индикатор положения тела",
   "UI_options_SMP_LethalStealth_ShowHud_tooltip": "Показывать индикатор положения тела. <LINE>Рекомендуется: <RGB:0,1,0> <SPACE>[Вкл.]",
-  "UI_options_SMP_LethalStealth_TransparencyHud": "Прозрачность индикатора положения тела (%)",
-  "UI_options_SMP_LethalStealth_TransparencyHud_tooltip": "Чем выше значение, тем прозрачнее индикатор. <LINE>Рекомендуется: <RGB:0,1,0> <SPACE>[35%]"
+  "UI_options_SMP_LethalStealth_TransparencyHud": "Прозрачность индикатора положения тела (%%)",
+  "UI_options_SMP_LethalStealth_TransparencyHud_tooltip": "Чем выше значение, тем прозрачнее индикатор. <LINE>Рекомендуется: <RGB:0,1,0> <SPACE>[35%%]"
 }

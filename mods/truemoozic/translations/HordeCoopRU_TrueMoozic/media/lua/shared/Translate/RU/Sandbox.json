@@ -8,5 +8,22 @@
   "Sandbox_PZTrueMusicSandbox_StepVanTrunkBonus_option1": "Выкл. (как в основной игре)",
   "Sandbox_PZTrueMusicSandbox_StepVanTrunkBonus_option2": "Вкл. (только StepVan из True Moozic)",
   "Sandbox_PZTrueMusicSandbox_StepVanTrunkBonus_option3": "Все варианты StepVan",
-  "Sandbox_PZTrueMusicSandbox_StepVanTrunkBonus_tooltip": "Добавляет 1000 единиц вместимости багажника (со 160 до 1160). «Выкл.» сохраняет обычную вместимость. «Вкл.» действует только на фургон True Moozic. «Все» распространяется также на почтовые, рекламные и прочие фургоны StepVan. Действует на вновь появившиеся машины."
+  "Sandbox_PZTrueMusicSandbox_StepVanTrunkBonus_tooltip": "Добавляет 1000 единиц вместимости багажника (со 160 до 1160). «Выкл.» сохраняет обычную вместимость. «Вкл.» действует только на фургон True Moozic. «Все» распространяется также на почтовые, рекламные и прочие фургоны StepVan. Действует на вновь появившиеся машины.",
+  "Sandbox_PZTrueMusicSandbox_CassetteSpawnRate_tooltip": "Частота появления аудиокассет в процентах от обычной (от 0 до 100 000). При 0 предметы не появляются, 100 соответствует обычной частоте. Значение умножается на коэффициент появления кассетных блоков старого образца.",
+  "Sandbox_PZTrueMusicSandbox_CDSpawnRate_tooltip": "Частота появления альбомов из подключённых наборов компакт-дисков в процентах от обычной (от 0 до 100 000). При 0 предметы не появляются, 100 соответствует обычной частоте.",
+  "Sandbox_PZTrueMusicSandbox_CDScratchCleanChance_tooltip": "Вероятность найти неповреждённый диск без коробки, в процентах. Диски в коробках всегда целые. При повреждении на 25 процентов пропускается каждый второй трек, на 50 процентов играет только один трек, на 100 процентов пропускаются все треки и повтор отключается.",
+  "Sandbox_PZTrueMusicSandbox_CassetteCaseSpawnRate_tooltip": "Частота появления футляров для кассет в процентах от обычной (от 0 до 100 000). При 0 предметы не появляются, 100 соответствует обычной частоте.",
+  "Sandbox_PZTrueMusicSandbox_VinylSpawn_tooltip": "Частота появления виниловых пластинок в процентах от обычной (от 0 до 100 000). При 0 предметы не появляются, 100 соответствует обычной частоте.",
+  "Sandbox_PZTrueMusicSandbox_VinylPlayerSpawn_tooltip": "Частота появления проигрывателей винила в процентах от обычной (от 0 до 100 000). При 0 предметы не появляются, 100 соответствует обычной частоте.",
+  "Sandbox_PZTrueMusicSandbox_WalkmanSpawn_tooltip": "Частота появления кассетных плееров Walkman в процентах от обычной (от 0 до 100 000). При 0 предметы не появляются, 100 соответствует обычной частоте.",
+  "Sandbox_PZTrueMusicSandbox_BoomboxSpawn_tooltip": "Частота появления бумбоксов в процентах от обычной (от 0 до 100 000). При 0 предметы не появляются, 100 соответствует обычной частоте.",
+  "Sandbox_PZTrueMusicSandbox_CassetteCaseSpawnRate": "Частота появления футляров для кассет (%%)",
+  "Sandbox_PZTrueMusicSandbox_CassetteSpawnRate": "Частота появления кассет (%%)",
+  "Sandbox_PZTrueMusicSandbox_CDSpawnRate": "Частота появления компакт-дисков (%%)",
+  "Sandbox_PZTrueMusicSandbox_SkypeRingChance": "Вероятность звонка в Skype (%%)",
+  "Sandbox_PZTrueMusicSandbox_VinylPlayerSpawn": "Частота появления проигрывателей винила (%%)",
+  "Sandbox_PZTrueMusicSandbox_VinylSpawn": "Частота появления виниловых пластинок (%%)",
+  "Sandbox_PZTrueMusicSandbox_WalkmanSpawn": "Частота появления плееров Walkman (%%)",
+  "Sandbox_PZTrueMusicSandbox_BoomboxSpawn": "Частота появления бумбоксов (%%)",
+  "Sandbox_PZTrueMusicSandbox_ZombieWalkmanSpawnRate": "Шанс найти Walkman у зомби (%%)"
 }

@@ -7,5 +7,11 @@
   "Sandbox_NeatLockpicking_RandomPinCountMax": "Макс. случайное количество штифтов",
   "Sandbox_NeatLockpicking_RandomPinCountMin": "Мин. случайное количество штифтов",
   "Sandbox_NeatLockpicking_ReinforcedDoorPinCount": "Количество штифтов у усиленной двери",
-  "Sandbox_NeatLockpicking_ResetPinsOnBreak": "Сбрасывать штифты при поломке"
+  "Sandbox_NeatLockpicking_ResetPinsOnBreak": "Сбрасывать штифты при поломке",
+  "Sandbox_NeatLockpicking_ReinforcedYellowHitValue_tooltip": "Попадание в жёлтую зону при взломе усиленной двери по умолчанию добавляет 10 процентов прогресса.",
+  "Sandbox_NeatLockpicking_ReinforcedGreenHitValue_tooltip": "Попадание в зелёную зону при взломе усиленной двери по умолчанию добавляет 20 процентов прогресса.",
+  "Sandbox_NeatLockpicking_CrowbarProgressDecayAmount_tooltip": "Потеря прогресса взлома за один такт. По умолчанию теряется 1 процент.",
+  "Sandbox_NeatLockpicking_CrowbarProgressDecayAmount": "Потеря прогресса за такт при взломе ломом (%%)",
+  "Sandbox_NeatLockpicking_ReinforcedGreenHitValue": "Прогресс за зелёное попадание по усиленной двери (%%)",
+  "Sandbox_NeatLockpicking_ReinforcedYellowHitValue": "Прогресс за жёлтое попадание по усиленной двери (%%)"
 }
