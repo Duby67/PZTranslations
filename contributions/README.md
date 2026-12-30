@@ -10,6 +10,7 @@ Each folder contains a proposed translation and, where useful, suggestions for i
 | --- | --- |
 | [Better Auto Mechanics](better-auto-mechanics/) | [GitHub](https://github.com/Darkblader24/pz-better-auto-mechanics) |
 | [CH Status HUD](ch-status-hud/) | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3776182375) |
+| [Common Sense](common-sense/) | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2875848298) |
 | [Frockin Wiseguys!](frockin-wiseguys/) | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3538760023) |
 | [Functional Gutters](functionalgutters/) | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3439305933) |
 | [FWO Fitness Workout Overhaul](fwo-fitness-workout-overhaul/) | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2940354599) |

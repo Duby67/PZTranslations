@@ -30,6 +30,7 @@ mods/<slug>/
 
 - [1VCESTANDARD](1vcestandard/)
 - [amclub](amclub/)
+- [Barricaded World](barricaded-world/)
 - [BetterWalkieTalkies](betterwalkietalkies/)
 - [BobrMinigun](bobrminigun/)
 - [BuildingCraft](buildingcraft/)

@@ -1,0 +1,22 @@
+{
+  "id": "HordeCoopRU_BarricadedWorld",
+  "require": "BarricadedWorld",
+  "files": [
+    {
+      "source": "mods/BarricadedWorld/42/media/lua/client/BW_ContextMenuAction.lua",
+      "sha256": "c456342dc1233228238d5abb7115a0f723ae72c5dc98d9b404de6a5e8bde28bb",
+      "changes": [
+        {
+          "line": 23,
+          "text": "Remove erosion protection",
+          "key": "ContextMenu_BarricadedWorld_Remove"
+        },
+        {
+          "line": 25,
+          "text": "Protect from erosion",
+          "key": "ContextMenu_BarricadedWorld_Protect"
+        }
+      ]
+    }
+  ]
+}
